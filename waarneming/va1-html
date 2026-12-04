@@ -1,0 +1,264 @@
+<html><head>
+<meta charset="iso-8859-1">
+		<title>Chronofotografie</title>
+
+<style type="text/css">
+content,BODY{
+font-weight:normal; font-size: 10pt; font-family:Helvetica Neue;  color:black; font-weight: lighter;
+}
+
+         A.noUL {
+      text-decoration:none; font-family:helvetica, sans-serif; color:black;text-align:left; letter-spacing:.10em;font-size: 16pt;line-height:16pt; font-weight:regular;
+        }
+  A.noUL1 {
+      text-decoration:none; font-family:helvetica, sans-serif; color:#0000ff;text-align:left; letter-spacing:.10em;font-size: 12pt;line-height:16pt; font-weight:regular;
+        }
+.b {text-decoration: none; color:lime;font-size: 16pt;}
+.c  color:black;font-size: 12pt;}
+.d {text-decoration: none; color:black;font-size: 20pt;}
+.hidden{display:none}
+
+A:hover {color:lime;}  
+A:hover{text-decoration:underline;}
+
+#Divhome{position:absolute; left:75px; top:30px; width:25px; z-index:4;}
+#Divindex {position: absolute; left: 115px; top: 30px; width: 25px; z-index:2;}
+#voorblad{ position: absolute; left: 75px; top:75px; width: 200px; z-index:2;}
+.space{height:8px;}
+.spacea{height:8px;}
+.spaceb{height:16px;}
+.spacec{height:32px;}
+//-->
+</style>
+</head>
+<body bgcolor="WHITE">
+<div id="Divhome">	
+	<a href="../../home/index.html"><img src="../../site/homebox.gif" alt="picture" width="25" height="25" border="0"></a>
+</div>	
+<div id="Divindex"><a href="index.html"><img src="../site/box1.gif" alt="picture" width="25" height="25" border="0"></a></div>
+
+<div id="voorblad"><a class="noUL" href="voorblad.html"></a></div>
+			
+<center>
+
+	<table border="0" cellpadding="2" cellspacing="0" width="650">
+		<body>
+		<tr>
+					<td valign="CENTER" colspan="2"><img src="images/dot.gif" alt="o" align="MIDDLE" width="1" height="6" border="0"></td>
+				</tr>
+	<tr>
+					<td width="50">
+						<br>
+					</td>
+					<td valign="CENTER" class="content">
+ Naar de Vrije Academie 1969
+				</td>
+				</tr>
+					<tr>
+					<td valign="CENTER" colspan="2"><img src="images/dot.gif" alt="o" align="MIDDLE" width="1" height="12" border="0"></td>
+				</tr>	
+					<tr>
+					<td width="50">
+						<br>
+					</td>
+					<td valign="CENTER" class="content">
+Herinnerd omstreek 2023/2024.  Opgeschreven 2025.
+				</td></tr>
+					<tr>
+					<td valign="CENTER" colspan="2"><img src="images/dot.gif" alt="o" align="MIDDLE" width="1" height="4" border="0"></td>
+				</tr>	
+						
+				<tr>
+					<td width="50">
+						<br>
+					</td>
+					<td valign="CENTER" class="content">
+	Verhuisd van Groningen naar den Haag in 1968.  
+</td>					
+				</tr>
+				
+					<td width="50">
+						<br>
+					</td>
+					<td valign="CENTER" class="content">
+Als je net in een nieuwe stad aankomt heb je nog een andere blik, nog niet ben je de precieze waarnemer die gebruik maakt van de stad om een of ander doel  te bereiken . Er is nog 'vreemdheid'.</TD>
+</TR>
+						<tr>
+					<td width="50">
+						<br>
+					</td>
+					<td valign="CENTER" class="content">
+Ik schreef me in aan de Vrije Academie. En koos een drietal cursussen. 
+				</td>
+			</tr>
+	
+		
+				<tr>
+					<td width="50">
+						<br>
+					</td>
+					
+					<td valign="CENTER" class="content">
+					Je mocht alle gangen af om  te kijken wat er in de lokalen aan de hand was. Dat was zo als op de Rijksuniversiteit Groningen. Gangen en aan twee kanten lokalen. Je kon recht maar ook schuin oversteken. Zoals in een hotel. Of zoals in de film van Jean Renoir La R&egrave;gle du Jeu. De gasten hoorden een schot. Ze verlieten hun kamers en kwamen samen in de gang, waar kwam dat schot vandaan?
+				</td>
+				</tr>
+				
+				<tr>
+					<td width="50">
+						<br>
+					</td>
+		<td>			
+		 Er was &eacute;&eacute;n afdeling waar  alle studenten langs liepen op weg naar de kantine : de afdeling 'lassen'. 
+	</tr>
+		<tr>
+					<td width="50">
+						<br>
+					</td>
+		<td>			
+		 <b>Scene</b>. Ik zag leerlingen gebogen over vuur,  bezig ijzer zacht te maken.
+De vierhoekigheid van een gewoon lokaal was er niet, de ruimte leek meer op een grot.
+ Die van Hephaistos (Vulcanus)  bijvoorbeeld die met zijn &eacute;&eacute;n-ogige assistenten  een of ander mythisch voorwerp aan het maken was. Ja dat zag ik. Ik dacht ook: NOU DAT ZAL WEL.  Niet voor niets was er nog maar net een culturele revolutie geweest en kwam  oude al verworven kennis op de tweede plaats te staan. Mijn verbeelding boorde een diepere laag aan. Het waren die  werkende lichamen. De concentratie ervan. Dat ruwe materiaal. En die  wens  bij de leerlingen dat materiaal om te zetten, er iets anders van te maken .</td>
+	</tr>
+
+				<tr>
+					<td width="50">
+						<br>
+					</td>
+						<td>
+					
+	<b>Scene</b>. Een slagorde van driepoten waarop, naar ik aannam, fototoestellen waren vast geschroefd  Het ging om een flink aantal. Ik stond daar achter. Mijn blik volgde  die rij automatisch..
+Er v&oacute;&oacute;r liepen leerlingen, vager van vorm, stappen te maken. Ze volgden die zelfde rij. Er was een bevelende stem. Er moest iets. Iemand struikelde. Ik zag alleen de achterkant van de apparaten, niet de voorkant waar de lenzen zitten.   Er waren g&eacute;&eacute;n fotografen. Het lukte mijn be-indrukte geest  toch  dit tafereel  mee te nemen door de tijd heen. </td>
+			</tr>
+			<tr class="spacea"></tr>	
+			
+		<tr>
+					<td width="50">
+						<br>
+					</td>
+					
+	<td>
+<i> -Ze kwam pas opduiken toen ik nog maar kort geleden
+de tijd nam naar mijn animatie scores te kijken. Naar de driedelige structuur van de bewegingen, naar de synchronie ervan, naar  de tijdlijn bovenaan, naar de playhead die de posities in de tijd aanwijst. Die met zijn rode lijn  over de genummerde tijdseenheden rent en tegelijk elke tel van de onderste beweging (de ondergrens) raakt.  Zouden dit die  rij open en dichtgaande  lensopeningen voorstellen, die ik toen niet kon zien? Frans Zwartjes die bezig was de uitvinding van Muybrigde, de chronofotografie, uit te leggen?	</td>
+</TR>
+<tr class="spacea"></tr>	
+				
+<tr class="spacea"></tr>	
+					
+							<tr>
+					<td width="50">
+						<br>
+					</td>
+					
+	<td>
+<b>Oh, ik zat  al op de Vrije Akademie v&oacute;&oacute;r dat ik naar Thailand ging.'</B>
+		</td>
+			</tr>
+				<tr class="spacea"></tr>
+				
+					
+					<tr class="spacea"></tr>	
+					
+							<tr>
+					<td width="50">
+						<br>
+					</td>
+					
+	<td>
+<i>Het beleefde was eind jaren zestig vorige eeuw. De visuele verbeelding er van, was in het tweede decennium van de volgende eeuw! Je hebt geen controle over het tijdstip waarop een belevenis weer bij je  komt. Je hebt een suggestie nodig en dat was die  playhead. Er is nog een voorwaarde natuurlijk. De scene die je ooit gezien hebt, moet een 'ontmoeting'  zijn geweest. 
+Je moet door haar schot getroffen zijn.
+		</td>
+			</tr>
+				<tr class="spacea"></tr>	
+	<tr>
+					<td width="50">
+						<br>
+					</td>
+					<td valign="CENTER" class="content"> Na 6 maanden VA brak ik af. Bestemming Bangkok. </TD>
+			</tr>
+			<tr class="spacea"></tr>						
+		
+					<tr class="spacea"></tr>	
+					
+			<tr>
+					<td width="50">
+						<br>
+					</td>
+					<td valign="CENTER" class="content"> Ethel Portnoy die de grot vergeleek met de bioscoop. Lascaux met Tuschinski. Ja!</TD>
+			</tr>
+					
+<tr class="spacea"></tr>
+				
+			<tr>
+					<td width="50">
+						<br>
+					</td>
+					<td valign="CENTER" class="content"> 'Slagorde' was een term van Raaijmakers.</TD>
+			</tr>
+		
+			<tr class="spacea"></tr>	
+			<tr>
+					<td width="50">
+						<br>
+					</td>
+					<td valign="CENTER" class="content"> Een stuk weggelaten.</TD>
+			</tr>					
+				<!--		<tr>
+					<td width="50">
+						<br>
+					</td>
+	<td>
+<i>De ondergrens of beweging 1: één voor één worden de figuren in rap tempo door elkaar vervangen. De tijd doet dat. Bij elke tel komt er voor het &eacute;ne figuur een ander in de plaats. Het is het mitrailleurvuur van de tijd. En niet alleen van de tijd. Men heeft er over geschreven en nagedacht. Over het samenvallen van de uitvinding van fotografie en film met het geweld van de grote wereldoorlogen. Zelfs in mijn score die het filmische alleen maar wil simuleren, kan je dat  mechanisme van geweld onderscheiden.</i>
+		</td>
+			</tr>-->
+<!--	<tr>
+
+					<td width="50">
+						<br>
+					</td>
+				
+					<td valign="CENTER" class="content"> 
+				Herinneringen kun je niet in commando afroepen. 
+					</TR>
+					<TR class="spacea"></TR>	
+<TR>
+					<td width="50">
+						<br>
+					</td>
+				
+					<td valign="CENTER" class="content"> 
+			Ethel Portnoy maakte de belangrijke vergelijking tussen grot en bioscoop. Lascaux/Tuchinski
+					</td> 
+					</TR>
+					<TR class="spacea"></TR>	
+	<TR>
+					<td width="50">
+						<br>
+					</td>
+				
+					<td valign="CENTER" class="content"> 
+			Die leuke mannen die je je meenamen naar Parijs. Later werden ze allemaal bestuurders en smeerden ze een extra laag patriarchaat en regentendom over Nederland heen.-->
+					</TR>
+		
+		<!--		<tr>
+					<td width="50">
+						<br>
+					</td>
+				
+					<td valign="CENTER" class="content"> 
+			Herinneringen gaan niet altijd in volgorde. Dit tafereel vergat ik volledig en het is een geluk als de scene toch weer  op rijst  uit het verleden.
+					<td width="50">
+						<br>
+				
+				
+					<td valign="CENTER" class="content"> 
+
+					</td>
+					</TR>	-->
+		
+						
+              </table>
+               </center>
+               </body>
+               </html>
+		
+	
