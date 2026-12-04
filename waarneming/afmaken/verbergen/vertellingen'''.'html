@@ -1,0 +1,417 @@
+
+<html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "http://www.w3.org/TR/html4/loose.dtd">
+<head>
+		<TITLE>Vertellingen
+</TITLE>
+		
+<STYLE TYPE="text/css">
+content, BODY{
+font-weight:normal; font-size: 10pt; font-family:Helvetica Neue;  color:black; font-weight: lighter;
+}
+.num {
+font-size: 10pt; font-family:arial,helvetica, sans-serif; color:red;
+}
+
+         A.noUL {
+      text-decoration:none; font-family:helvetica, sans-serif; color:black;text-align:left; letter-spacing:.10em;font-size: 16pt;line-height:16pt; font-weight:regular;
+        }
+
+ A.noUL1 {
+  text-decoration: none;  font-family:helvetica, sans-serif; color:black;text-align:left; letter-spacing:.10em;font-size: 12pt;line-height:16pt; font-weight:regular;
+        }
+         A.noUL2 {
+  text-decoration: none;  font-family:helvetica, sans-serif; color:black;text-align:left; letter-spacing:.10em;font-size: 12pt;line-height:16pt; font-weight:regular;
+        }
+              A.noUL3 {
+text-decoration: none;   font-family:helvetica, sans-serif; color:black;text-align:left; letter-spacing:.10em;font-size: 12pt;line-height:16pt; font-weight:regular;
+        }
+.arrow{text-decoration: none; color:black;font-size: 30pt;}
+.a {text-decoration: none; color:black;font-size: 12pt;}
+.b {text-decoration: none; color:lime;font-size: 16pt;}
+.ab color:black;font-size: 12pt;}
+.c {text-decoration: none; color:black;font-size: 14pt;}
+.d {text-decoration: none; color:black;font-size: 20pt;}
+.hidden{display:none}
+.space{height:4px;}
+.spacea{height:8px;}
+.spaceb{height:20px;}
+.spacec{height:40px;}
+A:hover {color:lime;}  
+A:hover{text-decoration:underline;}
+#veld {position:absolute; left: 660; top:8; width:640; z-index:3;color:black;font-weight:normal;z-index:2}
+#arrowa{position: absolute; left:75; top:60; color:black;font-size: 30pt; z-index:4;}
+#indexwoord{position: absolute; left:120; top:76; color:black;font-size: 12pt; z-index:4;}
+#arrowb{position:absolute; left:1400px; top:40px; width:400px;letter-spacing:.18em; color: black;font-size: 30pt;z-index:5;}
+#terug{position:absolute; left: 1400px; top:85px; width:400px;letter-spacing:.18em; color: black;font-size: 12pt;z-index:3;}
+#arrowc{position:absolute; left: 1400px; top:120px; width:400px;letter-spacing:.18em; color: black;font-size: 30pt;z-index:5;}
+#abime{position:absolute; left: 1400px; top:164px; width:400px;letter-spacing:.18em; color: black;font-size: 12pt;z-index:3;}
+#Divhome{position:absolute; left:75px; top:30px; width:25px; z-index:4;}
+#Divindex {position: absolute; left: 115px; top: 30px; width: 25px; z-index:2;}
+#voorblad{ position: absolute; left: 75px; top:75px; width: 200px; z-index:2;}
+//-->
+</STYLE>
+</HEAD>
+
+<BODY BGCOLOR="WHITE">
+
+<DIV ID="Divhome" >	
+	<A HREF="../../home/index.html"><IMG SRC="../../site/homebox.gif" alt="picture" width="25" height="25" BORDER="0"></A>
+</DIV>	
+<DIV ID="Divindex"><A HREF="index.html"><IMG SRC="../site/box1.gif"  alt="picture"  width="25"height="25" BORDER="0"></A></DIV>
+
+<DIV ID="voorblad"><A CLass="noUL" HREF="voorblad.html">V o o r b l a d</A></DIV>
+	<CENTER>
+			
+			<TABLE BORDER="0" CELLPADDING="2" CELLSPACING="0" WIDTH="650px"> 
+<TR>
+ 					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+					Waarnemingsbelevenis&nbsp; &nbsp;  Opgeschreven vanaf 2021. Lock down. </TD>
+ </TR>
+<TR class="spacea"></TR>	
+  <TR>
+ 					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+				De vertellingen van Chr&eacute;tien de Troyes. Het geometrisch figuur van de spiraal
+ </TD>  
+ </TR>
+ <TR class="spacea"></TR> 		
+
+
+ <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+Film kan je rangschikken onder het eeuwenoude medium van de vertelling. 'Rangschikken onder' is niet het juiste woord. Film is allereerst een verlengstuk, een uitbreiding van de vertelling.
+</TD>
+</TR>
+
+ <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+ Ik heb het nu over de vroege oud-franse roman zoals bij voorbeeld die van de auteur Chr&eacute;tien de  Troyes of van een plaatsvervangende jongleur die  haar- zo omstreeks 1180 -  vertelde. Ze gaven haar door  aan het publiek <b><i>met hun levende stem </i></b>
+Je kan zelfs zeggen dat die oude vertellingen met zijn korte acht-lettergrepige dichtregel   - er zijn er meestal veel meer dan 7000 van in &eacute;&eacute;n enkel verhaal - en wel toen ze eenmaal het perkament hadden gemarkeerd, lichtstrepen zijn die zich uitstrekken naar het nu. Die vertellingen zijn niet alleen film maar ook TV in archa&iuml;sche staat. 
+</TD>
+</TR>
+ <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>.
+					<TD VALIGN="CENTER"  CLASS="content">
+Verhalen van gebeurtenissen uit Thebe, Troje, Rome en de keltische wereld die mondeling werden overgeleverd. Maar heel gedeeltelijk historisch. Terwijl de held(in) ondanks alle obstakels de voortgang van het verhaal op zich neemt. R&eacute;cits-montage.</TD>
+</TR>
+ <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+Niets is zo belangrijk in die verhalen als de blik. Lancelot die zijn blik op zijn 'dame' gericht heeft, terwijl hij met zijn vijand ruggelings de degens kruist. 
+</TD>
+</TR>
+
+ <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+Het hart en de geest  zijn net zulke belangrijke spelers.  Het hart gaat  soms sneller dan de oogopslag.
+</TD>
+</TR>
+  <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">Er zijn episoden die vertellen hoe het licht zich een beeld maakt van de dingen door ze af te tasten. Te scannen. De haarlok. In korte verzen . </TD>  
+ </TR>
+  <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+Er is een wetenschappelijke houding en dorst naar kennis. Een optische illusie wordt in ritme besproken. Er wordt gemeten in 'ellen' en andere maten. Om de echtheid van het vertelde te benadrukken.
+</TD>
+</TR>
+  <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+					 'Zelfverlies' wordt uitgebreid in dichtregels omgezet.  Het bijna maar niet helemaal flauw vallen van Lancelot bij het horen van de naam van zijn Dame. Slapstick. Het  machinale en waanzinnige van de plotseling opkomende sterke emotie. De motorische kracht ervan. Door de manier van dichten lijkt het komisch. Tegelijk is het ernstig.
+			</TD>
+					</TR>	
+					 <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+		 De wouden waren uitgestrekt. Er werd  gedwaald. Het mensdom was in klein getal. De ruimte was immens.  Het verdeelde die ruimte in meerdere ruimtes. Nodig om het leven aan te kunnen. Die tournooien waren natuurlijk slachtpartijen.
+		 </TD>
+					</TR>	
+				 <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+ Zie onze immense ruimte. Zie onze bioscoop ruimte. Ze is ook een ruimte verdeling.
+			</TD>
+					</TR>
+					
+ <TR class="spaceb"></TR>
+								 	<TR>
+					<TD ALIGN="CENTER" COLSPAN="2"><IMG SRC="images/spiraal.jpg" ALT="[spiraal]" ALIGN="middle" WIDTH="375" HEIGHT="" BORDER="0"></TD>
+				</TR>
+					 <TR class="spaceb"></TR>
+  <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+		<i>	 Het omvattende geometrische figuur dat niet alleen bij mijn figuren maar ook bij het filmische hoort zijn de spiraal en zijn beweging. Een spiraal die opwaarts en neerwaarts draait in een wereldwijde, virtuele ruimte. De filmpersonages
+					lopen op dat bewegelijke pad op zoek naar hun zelf gekozen graal om ons van hun val naar beneden &oacute;f val naar boven in  <i>tijd en plaats</i> verslag te doen.
+					 Volg de uitkijktoren van Tatlin en alle B-films.* &nbsp;De reeks loopt dezelfde paden af via de twee polen van het spectrum. De snelheden van dat schroefbewegende pad  - zijn zorgvuldig door mij uitgerekend. De hoogtes ervan - de vertikale beweging - zijn door mijn helper gemeten .</i>	</TD>
+					</TR>
+					
+<TR class="spacea"></TR>
+ <TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+					Zijn volgende roman Perceval introduceert de Graal.   Een geheimzinnige gouden schaal. Ze komt in het midden van een kleine stoet voorbij.  Overal kaarsen.  een oplichtende hal. Voorafgegaan door een drager die een lans van wit ijzer presenteert waar een druppel bloed van af druipt. .Een zilveren plank, 'a carving platter' wordt op het laatst getoond. Snijblad en dienblad tegelijk,
+					De episode geeft ons vrijheid van interpretatie. <i>Een </i>graal of schaal. Zonder hoofdletter. <i>Een  </i>graal die niet alleen iets heiligs zou kunnen bevatten maar ook geld, munten...  De stad Troyes was toen handelscentrum. Het hele register van de vertelling kan je inruilen voor een ander register dat van de commercie, dat van vraag en aanbod. En er zijn er meer.</TD>
+					</TR>	
+				<TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">Waarom is de passage van de stoet zo prachtig: er wordt <i>niet </i>gezegd wat er in de graal zit of  waar ze toe dient. De toehoorder kan zelf aan het werk. hij luister naar een  vertelling tegelijk naar een gedicht.</I>
+					</TR>		
+			
+		
+			 <TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+<i>Chretien de Troyes voegde er - wat later en in Noord Frankrijk - iets belangrijks aan toe: 'Geselligkeit'. Het sociale. <!--Door die toevoeging zie je de geledingen van een literatuur die er had kunnen zijn.Geselligkeit of het maatschappelijke.--> .</i> </TD>
+					</TD 
+					</TR>
+			<TR class="spacea"></TR>
+			
+						<TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+ Puur film (figuur BA) uiteindelijk foto (figuur BB). Dat is de volgorde in mijn reeks tenminste. 
+					</TD>
+					</TR>	
+							<TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+Het uitvergroten van een detail.  Zelfs h&oacute;&eacute; de lans wordt vast gepakt wordt beschreven: in het midden van de schacht.
+					</TD>
+					</TR>	
+					<TR class="space"></TR>				
+				 	<TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+Het kasteel met de zeshonderd ramen.
+					</TR>	
+					<TR class="space"></TR>	
+						 	<TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+ Het nadrukkelijk besproken stralend witte tafelkleed (dat zich tot in onze tijd uitrolt en geverticaliseerd terug te vinden is in de bioscoop ruimte) etc. Overvloed wordt in alle toonaarden beschreven. De tafel is van ivoor. Het materiaal komt van <i>buiten..</i>
+ </TD>
+					</TR>	
+							 	<TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+De stoet komt uit een kamer te voorschijn en  verdwijnt weer in een kamer. Het donker. Herhaling van het tafereel.
+ </TD>
+					</TR>
+   <TR class="spacea"></TR>		
+  						  <TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+<i>Die graal stoet lijkt wel op mijn stoet. Tot zover.  Wanneer de graal in een latere episode van de vertelling opnieuw verschijnt wordt er verteld wat er in zit, een hostie. Daar gaat de vergelijking scheef.</i></TD>
+</TR>			
+					 <TR class="space"></TR>
+				
+	<TR class="spacec"></TR>		
+				<TR>
+					<TD ALIGN="CENTER" COLSPAN="2"><IMG SRC="images/spectraal/spectrum.jpg" ALT="[picture]" ALIGN="middle" WIDTH="700" HEIGHT="" BORDER="0"></TD>
+					</TR>
+				</TR>
+   
+		<TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+				<i>	<span style="font-size:10pt;">Geprint op een Epson Stylus Photo 1200. 1999. </span></i></TD>
+</TR>
+		
+			 			
+  <TR class="spacea"></TR>
+	
+			<TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+Wat ze  wel gemeen hebben is <i>het spectrale.</i> Daarbinnen in opereert niet alleen het visuele zintuig maar ook het gehoor en de tastzin. </i></TD>
+					</TR>	
+			
+	<TR class="spacea"></TR>		
+				   <TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+<i>Beiden zijn vertellingen. En toen en toen... Het &eacute;&eacute;n na het ander. </TD>
+</TR>
+			   <TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+<i>Beiden tonen ze. Het gaat om de verbeelding. Een proces, een processie. En er is het neer zetten van de getoonde schalen. </TD>
+</TR>
+							
+ <TR class="spacea"></TR>
+
+ <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+Het overkoepelende thema van de Lancelot is de contrapasso. De passende straf voor hen die niet onmiddelijk hun Dame willen dienen maar aarzelen. 
+Ze komen in tijdnood en moeten zich vervolgens holderdebolder haasten. Ach!</TD>
+					</TR>	
+					 <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+                    
+  </TD>
+</TR>	
+	 <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+Ook in de Perceval is er een contrapasso Eerst vraagt hij te veel. Later te weinig. </TD>
+					</TR>	
+<TR class="spacea"></TR>	
+ <TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content">
+					*De spiraal figuur. Geinspireerd op  een verhaal van Michel Leiris </TD>
+</TR>
+<TR>
+    			<TD WIDTH="20">
+						<BR>
+					</TD>.
+					<TD VALIGN="CENTER">
+					</TD>
+				</TR> 	
+  <TR class="spacea"></TR>		
+    <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content"> <A class="noUL3" HREF="bekertjesnieuw.html"> Bekers</A> </TD>  
+ </TR>
+  <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content"> <A class="noUL3" HREF="schroevenvervolg.html"> Copia of overvloed</A> </TD>  
+ </TR>
+
+ <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content"> <A class="noUL3" HREF="../headers/3doud.html"> Het vinden van de spiraalbeweging</A> </TD>  
+ </TR>
+ <TR>
+					<TD WIDTH="50">
+						<BR>
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="content"> <A class="noUL3" HREF="enschede_5.html"> Ivoor</A> </TD>  
+ </TR>
+	<TR class="spacea"></TR>	
+			<TR>
+  				<TD WIDTH="50">
+						<BR>
+					</TD>
+		<TD VALIGN=RIGHT ALIGN=TOP BGCOLOR="#FFFFFF">
+		<A HREF="#top"  ><FONT COLOR="black" ><I><NOBR>go to top</I></FONT></A></TD>
+	</TR>
+  	  <TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="hidden">
+<i>Reeksen die  vertellingen zijn.
+</TD>
+</TR>	  	
+		<TR>
+    			<TD WIDTH="20">
+						<BR>
+					</TD>.
+					<TD VALIGN="CENTER">
+						<HR>
+					</TD>
+				</TR> 	
+							   <TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="hidden">
+<i>Als je die twee vertellingen met elkaar kruist, met elkaar vermengt, dan zal je een hieuw soort vertelling krijgen. Vader, moeder, kind.</TD>
+</TR>	
+		   <TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="hidden"><i>De reeksen van Euclides / Soll LeWitt zijn eigenlijk  vertellingen. De &eacute;ne vorm komt na de andere. De reeks van de gekleurde lichten in de stad  is zelf ook een vertelling. Het &eacute;ne licht komt op na het andere licht. </i></TD>
+					</TR>	
+					 <TR>
+					<TD WIDTH="50">
+						<BR>  
+					</TD>
+					<TD VALIGN="CENTER"  CLASS="hidden">
+Zijn romans komen voort uit de Oud- proven&ccedil;aalse literatuur. De zangers zeiden het toen nog kort en krachtig: van het oog naar het hart. Van het hart naar het oog. Er was een bijna onzichtbare derde: degene die de verzen door stuurde naar de geliefde..De Derde die er bij komt. Le postillon d'amour.
+					</TD 
+					</TR>
+			<TR class="spacea"></TR>	
+</TABLE>
+		</CENTER>
+	</BODY>
+</HTML>

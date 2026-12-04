@@ -1,0 +1,107 @@
+
+
+<html>
+<head>
+<title>koor van signalen</title>
+
+<script language="JavaScript" >
+
+function preload(imgObj,imgSrc) {
+                  if (document.images) {
+                          eval(imgObj+' = new Image()')
+                          eval(imgObj+'.src = "'+imgSrc+'"')
+                  }
+        }
+
+function changeImage(layer,imgName,imgObj) {
+                  if (document.images) {
+                          if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                          else document.images[imgName].src = eval(imgObj+".src")
+                  }
+          }
+
+
+</script>
+
+
+
+
+<STYLE TYPE="text/css">
+
+ body{color: black;
+	font-family: helvetica;
+	font-size: 10pt;
+	line-height:10pt;
+       } 
+       
+A.noUL { 
+text-decoration:none;
+color:#000000;
+}
+.w { text-decoration:none;
+
+color:#000000;font-size: 14pt;
+}
+
+.h {
+font-size: 16pt;
+line-height:30pt;
+font-family:  helvetica,sans serif;
+color: "#000000";
+}
+
+A:hover {color: yellow;}
+    
+#imgDiv { position:relative; left:350; top:10; width:633;z-index:2;}
+#div2a {position:absolute; left:8; top:190; width:990;z-index:2;}
+#div2 {position:absolute; left:8; top:340; width:990;z-index:2;}
+
+#div3 {position:absolute; left:920; top:620; width:990;z-index:1;font: 20pt;}
+
+#div4 {position:absolute; left:900; top:590; width:20;z-index:1;font: 20pt;}
+
+#text{position:absolute; left:890; top:40; width:40;z-index:1;font:18pt;z-index:2;}
+#text1{position:absolute; left:1000; top:40; width:400;z-index:1;font:18pt;z-index:2;}
+
+#DIVhomebox1 {position: absolute; left:10; top:10; width:25;z-index:2;}
+#DIVhomebox2 {position: absolute; left:10; top:620; width:25;z-index:2;}
+#index {position: absolute; left:40; top:10; width:25;z-index:3}
+#index2 {position: absolute; left:40; top:620; width:25;z-index:3}
+#DIVnotes{position: absolute; left:900; top:10; width:200; z-index:3;}
+
+</STYLE>
+</HEAD>
+
+<BODY BGCOLOR="#FFFFFF">
+
+<DIV ID="imgDiv">
+
+<img name="myImg" src="images/obey2.gif" width="464" height="640" border="0"></a></DIV>
+
+
+
+
+<DIV ID="DIVhomebox1">
+					<A HREF="../../home/index.html"><IMG SRC="../../site/homebox.gif"  width="25" height="25" BORDER="0"></A>
+				</DIV>
+<DIV ID="DIVhomebox2">
+					<A HREF="../../home/index.html"><IMG SRC="../../site/homebox.gif"  width="25" height="25" BORDER="0"></A>
+				</DIV>
+
+
+<DIV ID="index"><A HREF="index.html"><IMG SRC="../../site/box1.gif"  width="25" height="25" BORDER="0"></A>	</DIV>
+<DIV ID="index2"><A HREF="index.html"><IMG SRC="../../site/box1.gif"  width="25" height="25"BORDER="0"></A>	</DIV>
+
+<DIV ID="div2a" CLASS="h"><I>Wij zijn <BR>
+de ja, de nee<BR>
+de push, de pull<BR>
+de duw, de trek<BR>
+de kom, de ga<BR>
+de nu, de nooit,<BR>
+gehoorzaam blindelings!</I></DIV>
+
+<DIV ID="text"><A CLASS="w" HREF="chorus.html"> English </A> </DIV>
+
+<DIV ID="text1"><A CLASS="w" HREF="../signalenkoor.html">teksten 1</DIV>
+</BODY>
+</HTML>

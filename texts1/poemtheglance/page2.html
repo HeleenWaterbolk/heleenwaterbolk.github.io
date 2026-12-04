@@ -1,0 +1,129 @@
+
+<HTML>
+<HEAD>
+	<TITLE>Exercice 2</TITLE>
+<script language="JavaScript">
+<!-- hide it
+// to ensure Browser support
+if((navigator.appName.charAt(0)=='N') && (parseInt(navigator.appVersion) >= 3)){
+        version = 1;
+}else{
+        if((navigator.appName.charAt(0)=='M') && (parseInt(navigator.appVersion) >= 3)){
+            version = 1;
+        }else{
+                version = 0;
+        }
+}
+if (version) { 
+        oneOn = new Image();
+        oneOn.src = "images/whitesquare.gif";
+        
+        oneOff = new Image();
+        oneOff.src = "images/orangesquare.gif";
+        
+       twoOn = new Image();
+       twoOn.src = "images/whitesquare.gif";
+        
+       twoOff = new Image();
+       twoOff.src = "images/AB2101.gif";
+       
+       threeOn = new Image();
+       threeOn.src = "images/whitesquare.gif";
+        
+       threeOff = new Image();
+       threeOff.src = "images/AB1101.gif";
+       
+      vierOn = new Image();
+      vierOn.src = "images/2b.gif";
+        
+      vierOff = new Image();
+       vierOff.src = "images/orangesquare.gif";
+       
+       
+    fourOn = new Image();
+       fourOn.src = "images/whitesquare.gif";
+        
+       fourOff = new Image();
+      fourOff.src = "images/AB3101.gif";
+       
+     
+        }
+        
+function rollOn(imgName) {
+        if (version){
+        imgOn = eval(imgName + "On.src");
+        document [imgName].src = imgOn;
+        }
+}
+function rollOff(imgName) {
+        if (version){
+        imgOff = eval(imgName + "Off.src");
+        document [imgName].src = imgOff;
+        }
+}
+// end hiding -->
+</script>
+
+
+<STYLE TYPE="text/css">
+<!--
+
+ body{
+	color:         #FFFFFF;
+	font-family:   verdana, arial,helvetica,sans-serif;
+	font-size:     14pt;
+} 	
+A.noUL {
+        text-decoration:none;color:         #FFFFFF;
+        }
+        .y{text-decoration:none;font-size: 30pt; color:black;}   
+A:hover {color:yellow;}           
+        
+#homebox {position:absolute;left:108;top:10;width:70;z-index:2;}          
+#box {position:absolute;left:130;top:10;width:70;z-index:2;}
+
+#glance	{position:absolute;left:35;top:6;z-index:2;width:70;z-index:2;}
+#ogenblik	{position:absolute;left:110;top:6;z-index:2;width:70;z-index:2;}
+#number{position:absolute;left:1100;top:6;color:black;width:70;z-index:3}
+
+#DIVSPACERDIV {position:absolute;left:100;  top:-20; width:706;z-index:3;}
+#arrow{position:absolute;left:995;top:555;z-index:2;width:70;}
+//-->
+</STYLE>
+</HEAD>	
+
+<BODY BGCOLOR="#CCCCCC"  LINK="000000" ALINK="FFFF00" VLINK="000000">
+<DIV ID="homebox"><A HREF="../../home/index.html"><IMG SRC="../../site/homebox.gif" BORDER="0"></A></DIV>
+<DIV ID="box"><A HREF="../index.html"><IMG SRC="../../site/box1.gif" BORDER="0"></A></DIV>
+
+<DIV ID="number">2</DIV>
+<DIV ID="SPACERDIV"><IMG SRC="images/spacer.gif" WIDTH="800" HEIGHT="0" HSPACE="0" VSPACE="0" BORDER="0"></DIV>
+
+<CENTER>
+ <TABLE WIDTH="768" CELLSPACING="0" CELLPADDING="0" BORDER="0" height="512">
+ <TR><TD WIDTH="768" BGCOLOR="#CCCCCC" VALIGN=TOP ALIGN=LEFT  BORDER="0"><IMG SRC="images/spacer.gif"  HEIGHT="49" HSPACE="0" VSPACE="0" BORDER="0"></TD></TR>
+   <TR>
+	 <TD WIDTH="256" BGCOLOR="#FFFFFF"  CELLSPACING="0" CELLPADDING="0"><A HREF=# onMouseover="rollOn('one')" onMouseout="rollOff('one')"><IMG SRC="images/orangesquare.gif"  BORDER="0" NAME="one"></A>
+	 </TD>
+	 <TD WIDTH="256" BGCOLOR="#FFFFFF" CELLSPACING="0" CELLPADDING="0"><A HREF=# onMouseover="rollOn('two')" 	onMouseout="rollOff('two')"><img src="images/AB2101.gif"  BORDER="0" NAME="two"></A>
+	 </TD>
+	 <TD WIDTH="256" BGCOLOR="#FFFFFF"  CELLSPACING="0" CELLPADDING="0"><IMG SRC="images/2a.gif" BORDER="0" >
+	 </TD>
+   </TR>
+ <TR>
+	<TD WIDTH="256" BGCOLOR="#FFFFFF"  CELLSPACING="0" CELLPADDING="0"><A HREF=# onMouseover="rollOn('three')" 	onMouseout="rollOff('three')"><img src="images/AB1101.gif"  BORDER="0" NAME="three"></A>
+	</TD>
+	<TD WIDTH="256" BGCOLOR="#FFFFFF"  CELLSPACING="0" CELLPADDING="0"><A HREF=# onMouseover="rollOn('vier')" 	onMouseout="rollOff('vier')"><IMG SRC="images/orangesquare.gif" BORDER="0" NAME="vier"></A>
+	</TD>
+	<TD WIDTH="256" BGCOLOR="#FFFFFF"  CELLSPACING="0" CELLPADDING="0"><A HREF=page3.html onMouseover="rollOn('four')" onMouseout="rollOff('four')"><img src="images/AB3101.gif" BORDER="0" NAME="four" VSPACE="0" HSPACE="0"></A>
+	</TD>
+  </TR>
+
+   <TR>
+<TD WIDTH="768" BGCOLOR="#CCCCCC" VALIGN=TOP ALIGN=LEFT  BORDER="0">&nbsp;</TD>
+<TD WIDTH="256" BGCOLOR="#CCCCCC" VALIGN=TOP ALIGN=LEFT  BORDER="0">&nbsp;</TD>
+<TD WIDTH="768" BGCOLOR="#CCCCCC" VALIGN=TOP ALIGN=RIGHT  BORDER="0"><FONT COLOR="black" size ="+1"><A class="y" HREF="page3.html">>&nbsp;</A></FONT></TD></TR>
+ </TABLE>
+</CENTER>
+</BODY>
+</HTML>
