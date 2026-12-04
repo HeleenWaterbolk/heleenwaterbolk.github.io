@@ -1,0 +1,88 @@
+
+<HTML>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "http://www.w3.org/TR/html4/loose.dtd">
+	<HEAD>
+	<TITLE>De emotionelen</TITLE>
+		<script language="JavaScript" >
+
+function preload(imgObj,imgSrc) {
+                  if (document.images) {
+                          eval(imgObj+' = new Image()')
+                          eval(imgObj+'.src = "'+imgSrc+'"')
+                  }
+        }
+
+function changeImage(layer,imgName,imgObj) {
+                  if (document.images) {
+                          if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                          else document.images[imgName].src = eval(imgObj+".src")
+                  }
+          }
+
+</script>
+
+<script language="JavaScript">
+
+<!--
+preload('header_preload','images/header.gif')
+
+preload('quote','images/quote2.gif')
+preload('q','images/quote2_over.gif')`
+preload('momaweb','images/moma.gif')
+//-->
+</script>
+	
+
+<STYLE TYPE="text/css">
+<!--
+body{color: gray;
+	font-family:verdana; helvetica, sans-serif;
+	font-size: 16pt;
+	line-height:16pt;font-weight:normal;} 
+  
+A.noUL{text-decoration:none;font-size:14pt;line-height: 16pt;color:black;font-weight: normal;letter-spacing:.10em;}
+A.noUL1{text-decoration:none;font-size:30pt;line-height: 30pt;color:black;font-weight: normal;letter-spacing:.10em;}
+A.noUL2{;font-size:14t;line-height: 14pt;color:black;font-weight: normal;letter-spacing:.10em;}
+A.h {font-size:14pt;font-family: helvetica;line-height:18pt;color:black;font-weight: normal;letter-spacing:.10em;z-index:6;}
+
+#blue{position:absolute; left:375; top:75; width:800;height:505; z-index:4;}
+#nieuwbeeld{position:absolute; left:920; top:15; width:900;text-align:left; letter-spacing:.10em; z-index:3;}
+
+
+#quoteDiv{position:absolute; left:145; top:15; width:200; z-index:4;}
+#rollover{position:absolute; left:154; top:80; width:200; z-index:4;}
+#headerDiv{position:absolute; left:154; top:640; width:930; z-index:4;}
+
+
+#Divhomebox {position:absolute; left:38; top:27; width:25; z-index:4;}
+#arrow{position:absolute; left:90; top:16; width:900; z-index:5;}
+#cursus{position:absolute; left:140; top:26; width:200;font-style:10pt; z-index:4;}
+
+#zin{position:absolute; left:375; top:640; width:1200; z-index:5;}
+#computer{position:absolute; left:375; top:830; width:1200; z-index:5;}
+#beweging{position:absolute; left:375; top:860; width:1200; z-index:5;}
+A:hover {color:lime;}
+A:hover{text-decoration:underline;}
+//-->
+</STYLE>
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<DIV ID="blue"> <IMG SRC="images/AA2slidecopy.jpg" width="550" height="550" BORDER="2"></DIV>
+<DIV ID="motorkracht"><A CLASS="noUL" HREF="../../supplement/motorkracht.html" </A></DIV>
+<DIV ID="serie"><A CLASS="noUL" HREF="../codes_final.html"></A></DIV>
+<DIV ID="ext" CLASS="noUL"><i></i></DIV>
+
+<DIV ID="Divhomebox" >	
+	<A HREF="../../home/index.html"><IMG SRC="../../site/homebox2.gif" width="25" height="25" BORDER="0"></A>
+</DIV>
+<DIV ID="arrow"><A CLASS="noUL1" HREF="theimage2.html">< </A></DIV>	
+
+<br >
+<DIV ID="zin"><span style="text-decoration:none; color:black;font-size: 14pt;"><i >"Een indruk is per definitie een dubbel ding: half deel  van <br > het object dat we beschouwen, half verzonken in ons zelf."<br >  <br > 
+
+Vertaald uit Marcel Proust</i ><BR><BR>Slide uit de caroussel van performance 1987, gescand. </span ></DIV>	
+<DIV ID="computer"><A HREF="../portfolio/werk/affect/index.html">	<span style="text-decoration:none; font-size: 14pt;color:black;">impressie / emotie	</span> </div>
+
+</BODY>	
+</HTML>

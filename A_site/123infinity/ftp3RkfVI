@@ -1,0 +1,79 @@
+
+
+<html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "http://www.w3.org/TR/html4/loose.dtd">
+<head>
+<title>Hoogsel klassiek&nbsp;&nbsp;&nbsp; l'Illusion de la saillie&nbsp;&nbsp;&nbsp;Diepte Illusie&nbsp;&nbsp;&nbsp;Toegang tot de waarneming&nbsp;&nbsp;&nbsp;&nbsp;Zeventiende eeuw en daarna</title> 
+<STYLE TYPE="text/css">
+
+BODY,font {
+font-family: helvetica, arial,sans-serif;font-size: 18pt; line-height:20pt; color:white;}
+
+A.noUL { 
+text-decoration:none;
+color:#FFFFFF;text-align:left; letter-spacing:.10em; font-size: 13pt; line-height:13pt;
+}
+
+i.H{ 
+text-decoration:none;color:#FFFFFF;text-align:left; letter-spacing:.10em; font-family: arial, helvetica,sans-serif; font-size: 12pt;
+}
+#div2 {
+font-size: 16pt;
+font-family:  helvetica,sans-serif;
+color:#000000;
+}
+#div3 {
+font-size: 12pt;
+font-family:  helvetica,sans-erif;
+}
+
+.h{
+font-size: 12pt;
+font-family: arial helvetica,sans-serif;
+}
+.i{text-decoration:none;color:white;}
+
+A:hover {color:yellow;}
+#opschrift{position:absolute; left:250px; top:40px; width:740px;z-index:1;}
+#imagea{position:absolute; left:250px; top:80px; width:740px;z-index:1;}
+#imageb{position:absolute; left:812px; top:280px; width:740px;z-index:2;}
+
+#etexta {position:absolute; left:810px; top:80px; width:600px;z-index:1;}
+#etextb {position:absolute; left:810px; top:110px; width:600px;z-index:1;}
+#etextc {position:absolute; left:810px; top:140px; width:800px;z-index:1;}
+#etextd {position:absolute; left:810px; top:170px; width:400px;z-index:1;}
+
+#etextartist{position:absolute; left:550px; top:600px;font-size: 12pt; width:400px;z-index:1;}
+#etexts{position:absolute; left:250px; top:640px; width:800px;color:#FFFFFF;text-align:left; line-height:11pt; letter-spacing:.10em; font-family: arial, helvetica,sans-serif; font-size:11pt;z-index:1;}
+#etextt{position:absolute; left:250px; top:660px; width:800px;color:#FFFFFF;text-align:left; line-height:11pt; letter-spacing:.10em; font-family: arial, helvetica,sans-serif; font-size:11pt;z-index:1;}
+#etextk{position:absolute; left:250px; top:700px; width:800px;color:#FFFFFF;text-align:left;line-height:11pt; letter-spacing:.10em; font-family: arial, helvetica,sans-serif; color:white;font-size:11pt;z-index:6;}
+
+#homebox {position: absolute; left:38px; top:27px; width:100px;z-index:2;}
+#text  {position:absolute; left:812px ; top:444px;width:600px; z-index:2;}
+#text2 {position:absolute; left:200px; top:580px;width:300px; z-index:2;}
+A:hover {color: yellow;}
+A:hover {text-decoration:underline;}   
+</STYLE>
+</HEAD>
+<BODY BGCOLOR="#000000">
+<DIV ID="opschrift"> diepte illusie klassiek</DIV>
+<DIV ID="imagea"><IMG SRC="images/hoog.gif" alt="picture" width="512" height="512" BORDER="2"></DIV>
+
+<DIV ID="imageb"><IMG SRC="images/illusion.gif" alt="picture" width="275" height="151" BORDER="2"></DIV>
+<DIV ID="text"><span style="font-family: helvetica, arial,sans-serif;text-decoration:none; color:white;font-size:9pt;"><i >tekening 1988</i></DIV>
+<DIV ID="etexta"><A CLASS="noUL" HREF="perspective.html"><i > diepte illusie primitief</i ></A></DIV>
+<DIV ID="etextb"><A CLASS="noUL" HREF="../animation/tafels/draden/index.html"><i >circulair perspectief </i ></A></DIV>
+
+<DIV ID="etextc"><A CLASS="noUL" HREF="hoogsel2.html"><i > </i ></A></DIV>
+<DIV ID="etextk" ><A class="i" HREF= "../portfolio/getekend/fonkels/index.html">Flonkers en uitsteeksels (tekeningen 1981/1982)</A ></DIV>
+
+<DIV ID="etextartist"><I Class="h">artist: Pieter Claesz 1630 </I></DIV>
+
+<DIV ID="etexts"><I>Lichtreflecties hebben allerlei vormen, zelf soms van een rechthoek.</DIV>
+<DIV ID="etextt">Weerspiegeling van een raam, het licht komt van buiten. </DIV>
+
+<DIV ID="homebox"><A HREF="../../home/index.html"><IMG SRC="../../site/homebox2.gif"  width="25" height="25" border="0"></A></DIV>
+
+</BODY>
+</HTML>

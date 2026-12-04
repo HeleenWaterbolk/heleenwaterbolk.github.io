@@ -1,0 +1,70 @@
+
+<html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "http://www.w3.org/TR/html4/loose.dtd">
+<head>
+<title> Exchange of action.</title>
+<STYLE TYPE="text/css">
+
+BODY,font {
+font-family: helvetica, arial,sans serif;font-size: 20pt; line-height:20pt; color:white;}
+A.noUL { 
+text-decoration:none;
+color:#FFFFFF;text-align:left; letter-spacing:.10em; color:white; font-weight:normal;font-size: 20px;z-index:2
+}
+i.H{ 
+color:#FFFFFF;text-align:left; letter-spacing:.10em; color:white; font-weight:normal;font-size: 20px;z-index:2
+}
+i.w{ 
+color:#FFFFFF;text-align:left; letter-spacing:.10em; color:white; font-weight:normal;font-size: 20px;z-index:2
+}
+A:hover {color: "#FFFF00;"}
+#div2 {
+font-size: 16pt;
+font-family:  helvetica,sans serif;
+color: "#000000";
+}
+
+#div3 {
+font-size: 12pt;
+font-family:  helvetica,sans serif;
+
+}
+.h{
+font-size: 12pt;
+font-family:  helvetica,sans serif;
+}
+
+A:hover {color: yellow;}
+
+#image     {position:absolute; left:250; top:80; width:740;z-index:1;}
+#etexta {position:absolute; left:810; top:80; width:200;z-index:1;}
+#etextb {position:absolute; left:810; top:110; width:200;z-index:1;}
+#etextc {position:absolute; left:810; top:140; width:400;z-index:1;}
+#etextd {position:absolute; left:810; top:170; width:400;z-index:1;}
+#etexte {position:absolute; left:810; top:200; width:400;z-index:1;}
+#etextartist {position:absolute; left:250; top:600; width:600;z-index:1;}
+#homebox1 {position: absolute; left:20 top:20; width:100; index:2;}
+#text  {position:absolute; left:680   ; top:580;width:100; z-index:2;}
+#text2  {position:absolute; left:200; top:580;width:300; z-index:2;}
+#pixa     {position: absolute; left:170; top:50; width:800;index:1;}
+#pixc     {position: absolute; left:-20; top:40; width:10;index:4;}
+</STYLE>
+</HEAD>
+
+<BODY BGCOLOR="#000000">
+
+<DIV ID="image">
+<IMG SRC="../foto/klik.gif" width="512" height="512" BORDER="2"></DIV>
+<DIV ID="etexta"><A CLASS="noUL" HREF="rollover.html"><I>123 Infinity</I></A></DIV>
+<DIV ID="etextb"><A CLASS="noUL" HREF="../AAimage/rollover2.html"><I>AA1101</I></A></DIV>
+<DIV ID="etexte"><A CLASS="noUL" HREF="../headers/toursdefrance/study.html"><I >Groeiende en krimpende omtrekken</I></A></DIV>
+<DIV ID="etextc"><A CLASS="noUL" HREF="perspective.html"><I > Diepte illusie  naief</I></A></DIV>
+<DIV ID="etextd"><A CLASS="noUL" HREF="hoogsel.html"><I >Diepte illusie klassiek </I></A></DIV>
+<DIV ID="etextartist"><I Class="w">In de Mezquita (784), Cordoba.</class></I></DIV>
+<DIV ID="homebox1"><A HREF="../../home/index.html"><IMG SRC="../../site/homebox2.gif" BORDER="0"></A></DIV></A></DIV>
+
+<DIV ID="text"><A CLASS="noUL" HREF="2a.html"><I></I></A></DIV>
+<DIV ID="text2"><A CLASS="noUL" HREF="1.html"><I></I></A></DIV>
+</BODY>
+</HTML>
