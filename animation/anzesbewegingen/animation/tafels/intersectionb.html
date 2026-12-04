@@ -1,0 +1,129 @@
+<html>
+<head>
+<title>operatie xy&nbsp;&nbsp;  tweaks-spans verweven met diepte hoogte   </title>
+		<script language="JavaScript" >
+		function preload(imgObj,imgSrc) {
+        if (document.images) {
+                eval(imgObj+' = new Image()')
+                eval(imgObj+'.src = "'+imgSrc+'"')
+        }
+}
+function changeImage(layer,imgName,imgObj) {
+        if (document.images) {
+                if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                else document.images[imgName].src = eval(imgObj+".src")
+        }
+}
+</script>
+
+	
+	
+<STYLE TYPE="text/css">
+<!--
+	
+<STYLE>
+	 body,font {
+	font-family: helvetica;arial,sans-serif,
+	font-size: 16pt;
+	line-height:20pt;
+	font-weight:regular;
+	color:yellow;
+       } 
+       
+A.h {text-decoration:none;font-size:16pt;font-family: helvetica;line-height:18pt;color:white;font-weight: normal;letter-spacing:.10em;z-index:6;}
+A.i {font-size:14pt;font-family: helvetica;line-height:18pt;color:black;font-weight: normal;letter-spacing:.10em;z-index:6;}
+A.j {text-decoration:none;font-size:14pt;font-family: helvetica;line-height:18pt;color:black;font-weight: normal;letter-spacing:.10em;z-index:6;}
+A.w {text-decoration:none;font-size:14pt;font-family: helvetica;line-height:18pt;color:white;font-weight: normal;letter-spacing:.10em;z-index:6;}
+A.y {text-decoration:none;font-size:16pt;font-family: helvetica;line-height:18pt;color:white;font-weight: normal;letter-spacing:.10em;z-index:6;}
+A.x{font-size:44pt;font-family: helvetica;line-height:44pt;color:white;font-weight: normal;letter-spacing:.10em z-index:3;}
+
+ A:hover {color: yellow;}   
+
+<!--
+#DIVhomebox {position: absolute; left:5; top:10; width:70;}
+#DIVhomebox2 {position: absolute; left:5; top:680; width:70;}
+
+#teksta {position: absolute; left:377; top:45; width:900;font-size:13pt;font-family: courier;line-height:18pt;color:#444444;font-weight: normal;letter-spacing:.1em;z-index:3;}
+
+
+#intersectie{position:absolute;left:920; top:15; width:900;font-size:18pt;font-family: helvetica;line-height:18pt;color:#444444;font-weight: normal;letter-spacing:.10em;z-index:3;}
+#kanteling{position:absolute; left:919; top:97; width:900;text-align:left; letter-spacing:.10em; z-index:4;}
+#register{position:absolute; left:919; top:127; width:900;text-align:left; letter-spacing:.10em; z-index:3;}
+#draai{position:absolute; left:920; top:45; width:900;text-align:left; letter-spacing:.10em; z-index:4;}
+
+
+
+#scoreb{position:absolute; left:920; top:75; width:900;text-align:left; letter-spacing:.10em; z-index:4;}
+
+#parent1Div {position:absolute; left:375; top:100; width:505; height:505; clip:rect(0,505,505,0); background-color:#000000; layer-background-color:#0000FF; z-index:3;}
+
+nieuwbeeld{position:absolute; left:920; top:75; width:900;text-align:left; letter-spacing:.10em; z-index:3;}
+complementair{position:absolute; left:920; top:105; width:900;text-align:left; letter-spacing:.10em; z-index:3;}
+
+#diagonaal{position:absolute; left:344;top:63; width:510; height:64;z-index:4;}
+
+#zesdiv{position:absolute; left:276; top:97; width:900; text-align:left;font-size:14pt;font-family: helvetica;line-height:18pt;color:white; letter-spacing:.10em; z-index:3;}
+#vijfdiv{position:absolute; left:276; top:195; width:900; text-align:left;font-size:14pt;font-family: helvetica;line-height:18pt;color:white; letter-spacing:.10em; z-index:3;}
+#vierdiv{position:absolute; left:276; top:295; width:900; text-align:left; font-size:14pt;font-family: helvetica;line-height:18pt;color:white;letter-spacing:.10em; z-index:3;}
+#driediv{position:absolute; left:276; top:395; width:900; text-align:left;font-size:14pt;font-family: helvetica;line-height:18pt;color:white; letter-spacing:.10em; z-index:3;}
+#tweediv{position:absolute; left:276; top:495; width:900; text-align:left;font-size:14pt;font-family: helvetica;line-height:18pt; color:white;letter-spacing:.10em; z-index:3;}
+#eendiv{position:absolute; left:276; top:593; width:900; text-align:left; font-size:14pt;font-family: helvetica;line-height:18pt; color:white;letter-spacing:.10em; z-index:3;}
+
+
+#hoek{position:absolute; left:259; top:623; width:900; font-size:14pt;font-family: helvetica;line-height:18pt;color:black;font-weight: normal;letter-spacing:.10em; z-index:3;}
+
+#duurdiv1{position:absolute; left:372; top:623; width:900; text-align:left;font-size:14pt;line-height:18pt;font-family: helvetica;color:black; letter-spacing:.10em; z-index:4;}
+#duurdiv2{position:absolute; left:461; top:623; width:900; text-align:left;font-size:14pt;line-height:18pt;font-family: helvetica;color:black;  letter-spacing:.10em; z-index:4;}
+#duurdiv3{position:absolute; left:556; top:623; width:900; text-align:left; font-size:14pt;line-height:18pt;font-family: helvetica;color:black; letter-spacing:.10em; z-index:4;}
+#duurdiv4{position:absolute; left:646; top:623; width:900; text-align:left;font-size:14pt;line-height:18pt;font-family: helvetica;color:black;  letter-spacing:.10em; z-index:4;}
+#duurdiv5{position:absolute; left:736; top:623; width:900; text-align:left;font-size:14pt;line-height:18pt;font-family: helvetica;color:black;  letter-spacing:.10em; z-index:4;}
+#duurdiv6{position:absolute; left:823; top:623; width:900; text-align:left; font-size:14pt;line-height:18pt;font-family: helvetica;color:black; letter-spacing:.10em; z-index:4;}
+
+#kloktwee{position:absolute; left:371; top:598; width:514; z-index:3;}
+
+#b{position:absolute; left:120; top:80; width:514;font-size:44pt;font-family: helvetica;line-height:44pt;color:black;font-weight: normal;letter-spacing:.10em z-index:3;}
+#c{position:absolute; left:120; top:170; width:514;font-size:44pt;font-family: helvetica;line-height:44pt;color:black;font-weight: normal;letter-spacing:.10em z-index:3;}
+#a{position:absolute; left:120; top:260; width:514;font-size:44pt;font-family: helvetica;line-height:44pt;color:black;font-weight: normal;letter-spacing:.10em z-index:3;}
+-->
+</STYLE>
+</HEAD>
+
+<BODY BGCOLOR="#999999">
+<DIV ID="DIVhomebox">
+					<A HREF="../../home/index.html"><IMG SRC="../../site/homebox.gif"  width="25" height="25"></FONT></A>
+				</DIV>
+
+<DIV ID="teksta"> <I>tweak is duw- of stootje, span is duur of tijd</I></DIV>
+
+<DIV ID="intersectie"><A CLASS="i" HREF="tweetotvijftwsplev.html"> <i> tw - sp 2-5 x diepte hoogte  </i></A></DIV>
+<DIV ID="kanteling"><A CLASS="h" HREF="../../headers/3d.html"><I>swayed by impressions</I></A></DIV>
+  
+<DIV ID="scoreb"><A CLASS="h" HREF="the4filters.html"></A></DIV> 			
+
+<DIV ID="parent1Div" CLASS="h"></DIV>
+
+<DIV ID="diagonaal"></DIV>
+
+
+
+<DIV ID="vijfdiv"> -75 &deg</A></DIV> 
+<DIV ID="vierdiv">- 60 &deg;</A></DIV> 
+<DIV ID="driediv">- 45 &deg;</A></DIV> 
+<DIV ID="tweediv">- 30 &deg;</A></DIV> 
+
+
+<DIV ID="hoek"><I> <FONT COLOR=#990000;></I></FONT></DIV>
+
+
+<DIV ID="duurdiv2">tw2-sp2</A></DIV>
+<DIV ID="duurdiv3">tw3-sp3</A></DIV> 
+<DIV ID="duurdiv4">tw4-sp4</A></DIV>
+<DIV ID="duurdiv5">tw5-sp5</A></DIV> 
+ 
+<DIV ID="b">B</DIV> 
+<DIV ID="c"><A CLASS="x" HREF="intersectionc.html">C</DIV>  
+<DIV ID="a"><A CLASS="x" HREF="intersectiona.html">A</DIV>
+
+</BODY>
+
+</HTML>

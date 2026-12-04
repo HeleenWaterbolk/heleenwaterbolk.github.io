@@ -1,0 +1,146 @@
+<html>
+<head>
+<title>Tijd en beweging</title>
+<script language="JavaScript" >
+
+function preload(imgObj,imgSrc) {
+                  if (document.images) {
+                          eval(imgObj+' = new Image()')
+                          eval(imgObj+'.src = "'+imgSrc+'"')
+                  }
+        }
+
+function changeImage(layer,imgName,imgObj) {
+                  if (document.images) {
+                          if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                          else document.images[imgName].src = eval(imgObj+".src")
+                  }
+          }
+</script>
+
+<script language="JavaScript">
+
+<!--
+preload('header_preload','images/header.gif')
+
+preload('quote','images/quote3.gif')
+preload('q','images/quote_over.gif')
+preload('momaweb','images/momaweb.gif')
+//-->
+</script>	
+	
+<STYLE TYPE="text/css">
+
+	<!--
+ .content,body{
+	font-family: Arial, Helvetica, sans-serif;
+	 text-align:left; letter-spacing:.10em; color:black; font-weight:normal; font-size: 20pt; 
+       } 
+A.noUL {
+        text-decoration:none; color:black;font-size: 24pt;
+        }
+ A.noUL1 {
+     text-decoration:none;    text-align:left; letter-spacing:.10em; color:black;font-weight:normal;font-size: 20pt; 
+        } 
+          
+   A.noUL2 {
+        text-decoration:none; text-align:left; letter-spacing:.10em; color:white; font-weight:normal;font-size: 18pt;
+        } 
+        
+         A.noUL3 {
+        text-decoration:none; text-align:left; letter-spacing:.10em; color:black; font-weight:normal;font-size: 24pt;
+        } 
+          A.noUL4 {
+        text-decoration:none; text-align:left; letter-spacing:.10em; color:black; font-weight:normal;font-size: 15pt;
+        } 
+             
+            
+   .h {
+       text-decoration:none; text-align:left; letter-spacing:.10em; color:black; font-weight:normal;font-size: 10pt;
+        }    
+A:hover {color:lime;}
+#Div0 {position:absolute; left:104; top:-350; width:550;z-index:1;}
+#Divsoll {position:absolute; left:380; top:188; width:390; z-index:4;}
+#Divweb {position:absolute; left:380; top:590; width:390;font-size: 26pt; z-index:4;}
+
+
+#beweging {position:absolute; left:400; top:30; width:2000; z-index:4;}
+
+#Div1 {position:absolute; left:400; top:110; width:2000; z-index:4;}
+#Divx {position:absolute; left:620; top:106; width:2000; z-index:4;}
+#Divy {position:absolute; left:650; top:106; width:2000; z-index:4;}
+#Divz {position:absolute; left:680; top:106; width:2000; z-index:4;}
+#Div1b {position:absolute; left:400; top:140; width:2000; z-index:4;}
+
+
+#Div2 {position:absolute; left:400; top:170; width:900; z-index:4;}
+#Div2a {position:absolute; left:400; top:200; width:900; z-index:4;}
+
+#Div3 {position:absolute; left:400; top:230; width:900; z-index:4;}
+
+#Div3a {position:absolute; left:765; top:237; width:900; z-index:4;}
+#Div3b {position:absolute; left:875; top:237; width:900; z-index:4;}
+#Div3c {position:absolute; left:985; top:237; width:900; z-index:4;}
+
+#Div4 {position:absolute; left:400; top:280; width:900; z-index:4;}
+#Div4a {position:absolute; left:920; top:280; width:900; z-index:4;}
+ 
+#timea{position:absolute;left:400;top:330; width:900; font-weight:normal;z-index:6;}
+#timeb{position:absolute;left:400;top:380; width:900; font-weight:normal;z-index:6;}
+#timec{position:absolute;left:400;top:430; width:900; font-weight:normal;z-index:6;}
+
+
+#spina {position:absolute; left:400; top:500; width:900;z-index:4;}
+#spinb {position:absolute; left:400; top:550; width:900;z-index:4;}
+#spinc {position:absolute; left:400; top:600; width:900;z-index:4;}
+#voorwerp {position:absolute; left:402; top:650; width:900;z-index:4;}
+
+#Divhome2 {position:absolute; left:5; top:10; width:18; z-index:5;}
+#resolution{position:absolute; left:68; top:610; width:400; z-index:5;}
+#quoteDiv{position:absolute; left:100; top:700; width:85; z-index:5;}
+#headerDiv{position:absolute; left:257; top:610; width:640; z-index:5;}
+-->
+</STYLE>
+
+</HEAD>
+
+<BODY BGCOLOR="#888888" topmargin="0" leftmargin="0" marginwidth="0" marginheight="0">
+
+<DIV ID="divhome2"><A HREF="../home/index.html"><IMG SRC="../site/homebox2.gif" width="25" height="25" BORDER="0"></A></DIV>
+
+<DIV ID="Divsoll"></DIV>
+<DIV ID="Divweb"> </DIV>
+
+<DIV ID="beweging"><FONT COLOR= "white" SIZE="+3">B e w e g i n g</FONT> &nbsp; &nbsp; &nbsp;<FONT COLOR= "black" SIZE="+3"><I>T i j d</I></FONT></DIV>
+
+
+<DIV ID="Div1"CLASS="noUL1">Black boxes</DIV>
+<DIV ID="Divx" ><A CLASS="noUL3"  HREF="tafels/intersectiona.html" > A</A></DIV>
+<DIV ID="Divy" ><A CLASS="noUL3"  HREF="tafels/intersectionb.html" > B</A></DIV>
+<DIV ID="Divz" ><A CLASS="noUL3" HREF="tafels/intersectionc.html" > C </A></DIV>
+
+<DIV ID="Div1b" class="h"><I> </I></DIV>
+<DIV ID="Div2"><A CLASS="noUL1" HREF="tweaks/scores1.html" >Scores animatie</A></DIV>
+<DIV ID="Div2a" class="h"><I></I></DIV>
+<DIV ID="Div3">Notaties en composities</DIV>
+<DIV ID="Div3a"><A CLASS="noUL4" HREF="tweaks/scores6.html">frame 54</A></DIV>
+<DIV ID="Div3b"><A CLASS="noUL4" HREF="tweaks/scores5.html">frame 34</A></DIV>
+<DIV ID="Div3c"><A CLASS="noUL4" HREF="tweaks/scores4.html">frame 23</A></DIV>
+
+<DIV ID="Div4"><A CLASS="noUL1" HREF="" >Serie 1 voorbeeld</A></DIV>
+<DIV ID="Div4a" class="h"><i></i></DIV>
+
+<DIV ID="timea"><A  CLASS="noUL2" HREF="timetrucking1/index.html">1 Time trucking &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</A></DIV>
+<DIV ID="timeb"><A CLASS="noUL2" HREF="timetrucking2/index.html">2 Time trucking &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</A></DIV>
+<DIV ID="timec"><A CLASS="noUL2" HREF="timetrucking3/index.html">3 Time trucking &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</A></DIV>
+		        
+<DIV ID="spina"><A CLASS="noUL1" HREF="lightspinners/index.html">4 Lightspinners</A></DIV>
+
+<DIV ID="spinb"> <A CLASS="noUL1" HREF="thelongtime/index1.html">5 The long time&nbsp;&nbsp;1</A></DIV>
+<DIV ID="spinc"> <A CLASS="noUL1" HREF="thelongtime/index2.html">6 The long time&nbsp;&nbsp;2</A></DIV>
+
+<DIV ID="voorwerp"> <A CLASS="noUL1" HREF="tweaks/vrijgebonden/vrijgebonden.html"></A></DIV>
+
+
+</HTML>
+

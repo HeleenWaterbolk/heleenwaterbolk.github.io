@@ -1,0 +1,218 @@
+
+<HTML>
+	<HEAD>
+		<TITLE>Het pompen &nbsp;&nbsp;de dynamiek van de vertikale verbindingenr &nbsp;&nbsp;</TITLE>
+		<script language="JavaScript" >
+		function preload(imgObj,imgSrc) {
+        if (document.images) {
+                eval(imgObj+' = new Image()')
+                eval(imgObj+'.src = "'+imgSrc+'"')
+        }
+}
+function changeImage(layer,imgName,imgObj) {
+        if (document.images) {
+                if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                else document.images[imgName].src = eval(imgObj+".src")
+        }
+}
+</script>
+
+<script language="JavaScript">
+
+<!--
+
+preload('header','images/headerblck.gif')
+
+preload('white_pix','images/w_pix.gif')
+
+preload('palet1a','images/fr133palet1.gif')
+preload('score1a','images/fr131score2.gif')
+preload('plaatje1a','images/fr131plaatjeblck.gif')
+preload('frame131','images/fr131.gif')
+
+
+preload('palet1','images/fr133palet1.gif')
+preload('score1','images/fr131score2.gif')
+preload('plaatje1','images/fr125plaatjeblck.gif')
+preload('frame125','images/fr125.gif')
+
+preload('palet2','images/fr133palet1.gif')
+preload('score2','images/fr131score2.gif')
+preload('plaatje2','images/fr122plaatjeblck.gif')
+preload('frame122','images/fr122.gif')
+
+
+preload('palet3','images/fr103palet1.gif')
+preload('score3','images/fr131score2.gif')
+preload('plaatje3','images/fr103plaatjeblck.gif')
+preload('frame103','images/fr103.gif')
+
+preload('palet4','images/fr103palet1.gif')
+preload('score4','images/fr131score2.gif')
+preload('plaatje4','images/fr94plaatjeblck.gif')
+preload('frame94','images/fr94.gif')
+
+preload('palet5','images/fr87palet1.gif')
+preload('score5','images/fr131score2.gif')
+preload('plaatje5','images/fr87plaatjeblck.gif')
+preload('frame87','images/fr87.gif')
+
+preload('palet6','images/fr87palet1.gif')
+preload('score6','images/fr131score2.gif')
+preload('plaatje6','images/fr83plaatjeblck.gif')
+preload('frame83','images/fr83.gif')
+
+
+preload('palet7','images/fr50palet1.gif')
+preload('score7','images/fr131score2.gif')
+preload('plaatje7','images/fr50plaatjeblck.gif')
+preload('frame50','images/fr50.gif')
+
+preload('palet8','images/fr50palet1.gif')
+preload('score8','images/fr131score2.gif')
+preload('plaatje8','images/fr30plaatjeblck.gif')
+preload('frame30','images/fr30.gif')
+
+preload('palet9','images/fr50palet1.gif')
+preload('score9','images/fr131score2.gif')
+preload('plaatje9','images/fr23plaatjeblck.gif')
+preload('frame23','images/fr23.gif')
+//-->
+</script>
+
+<style type="text/css">
+<!--
+
+A {
+font-family: helvetica, arial,sans-serif;font-size: 16; line-height:36pt; color:#ffffff;}
+
+.a {font-family: helvetica, arial,sans-serif;font-size: 24pt; line-height:24pt;font-style:normal;}
+A.b {text-decoration:none;color:#000000;font-size: 54pt;font-family: helvetica, arial,sans-serif;}
+A.c {text-decoration:none;font-family:Helvetica;text-decoration:none;font-size:14pt;line-height:14pt;color:white;font-weight: lighter;}
+A.d {text-decoration:none;font-family:Helvetica;text-decoration:none;font-size:14pt;line-height:14pt;color:white;font-weight: lighter;}
+A.e {text-decoration:none;font-family:Helvetica;text-decoration:none;font-size:16pt;line-height:14pt;color:white;font-weight: lighter;}
+A:hover {color:yellow;} 
+#Divarrow {position:absolute; left:30; top:565;width:40;z-index:5; font-weight:normal;z-index:3;color:white;}
+#palet1adiv {position:absolute; left:625; top:70; width:27; z-index:2;}
+#palet1div {position:absolute; left:660; top:70; width:27; z-index:2;}
+#palet2div {position:absolute; left:695; top:70; width:27; z-index:2;}
+#palet3div {position:absolute; left:730; top:70; width:27; z-index:2;}
+#palet4div {position:absolute; left:765; top:70; width:27; z-index:2;}
+#palet5div {position:absolute; left:800; top:70; width:27; z-index:2;}
+#palet6div {position:absolute; left:835; top:70; width:27; z-index:2;}
+#palet7div {position:absolute; left:870; top:70; width:27; z-index:2;}
+#palet8div {position:absolute; left:905; top:70; width:27; z-index:2;}
+#palet9div {position:absolute; left:940; top:70; width:27; z-index:2;}
+
+#framediv {position:absolute; left:380; top:68; width:53; z-index:5;}
+#headerDiv{position:absolute; left:520; top:135; width:512; z-index:5;}
+
+#pix1{position:absolute; left:190; top:15; width:208; z-index:3;}
+#pix2{position:absolute; left:190; top:20; width:10; z-index:3;}
+
+#pix3{position:absolute; left:850; top:540; width:7; z-index:6;}
+#pix4{position:absolute; left:700; top:678; width:70; z-index:6;}
+
+#text{position:absolute;font-family: helvetica, arial,sans-serif; left:1080; top:50;font-size: 16pt; color:white;width:1000; z-index:3;}
+#texta{position:absolute; font-family: helvetica, arial,sans-serif; left:1080; top:80; font-size:16pt;color:white;width:1000;z-index:3;}
+
+#textb{position:absolute; font-family: helvetica, arial,sans-serif; left:1080; top:550; font-size:32pt;color:white;width:1000;z-index:3;}
+
+#text1{position:absolute; left:1080; top:270; width:500;z-index:3;}
+#text2{position:absolute; left:1080; top:295; width:500; z-index:3;}
+#text2a{position:absolute; left:1080; top:320; width:500; z-index:3;}
+
+
+#text4{position:absolute; font-family: helvetica, arial,sans-serif;left:100;top:30; font-size:16pt;color:white; width:800; z-index:3;}
+#text5{position:absolute; font-family: helvetica, arial,sans-serif;left:1120;top:350; font-size:14pt;color:green; width:1000; z-index:3;}
+
+#text6{position:absolute; left:1090; top:120; width:500; z-index:3;}
+#Divhome1 {position:absolute; left:60; top:20; width:50; z-index:4;}
+#Divdatum {position:absolute; font-family: helvetica, arial,sans-serif; left:60; top:70; width:600;color:white; z-index:3;}
+#w_pix{position:absolute; font-family: helvetica, arial,sans-serif; left:60; top:50; width:600;color:white; z-index:3;}
+
+.spacea {
+	height: 8px;
+
+}
+.spaceb {
+	height: 16px;
+}
+.spacec {
+	height: 16px;
+}
+
+//-->
+</style>
+</HEAD>
+
+<BODY BGCOLOR="#000000" topmargin="0" leftmargin="0" marginwidth="0" marginheight="0">
+
+<DIV ID="headerDiv"><img name="myheader" IMG SRC="images/headerblck.gif" WIDTH="512" HEIGHT="399" HSPACE="0" VSPACE="0"></DIV>
+<DIV ID="framediv"><IMG name="frameholder" SRC="images/headerblck.gif" WIDTH="53" HEIGHT="530"></DIV>
+
+<!--JAVASCRIPT FOR BUTTONS STARTS HERE-->
+
+<DIV ID="text">roll snel over de toetsen: van links naar rechts en van rechts naar links</DIV>
+
+<DIV ID="texta"><span color="white">voor IPad: tik op de toetsen.</span></DIV>
+<DIV ID="textb"><span color="white"><A class ="e" HREF="../../headers/toursdefrance/grot.html">stroperige vloeistof &nbsp;Marcel Duchamp</A></DIV>
+
+
+<DIV ID="text1"><A  CLASS="c" HREF="../../supplement/motorkracht.html"><I>de hartlijn</A></DIV>
+<DIV ID="text2a"><A  CLASS="c" HREF="../../headers/hierarchy/1.html"><I>het invullen van  de vertikale</A></DIV>
+<DIV ID="text2" ><A  CLASS="c" HREF="../tweaks/scores3.html"><I>peilingen </DIV>
+
+<DIV ID="text4">THEORY</DIV>
+
+
+<DIV ID="palet1div"><a href="javascript:void(null)"
+onMouseOver="changeImage('palet1div','mypalet1','score1'),changeImage('headerDiv','myheader','plaatje1'),changeImage('framediv','frameholder','frame125')"
+onMouseOut="changeImage('palet1div','mypalet1','palet1'),changeImage('headerDiv','myheader','header'),changeImage('framediv','frameholder','header')">
+<img name="mypalet1" src="images/fr133palet1.gif" ALT=""  WIDTH="25" HEIGHT="530" border="0"></A></DIV> 
+
+
+<DIV ID="palet2div"><a href="javascript:void(null)"
+onMouseOver="changeImage('palet2div','mypalet2','score2'),changeImage('headerDiv','myheader','plaatje2'),changeImage('framediv','frameholder','frame122')"
+onMouseOut="changeImage('palet2div','mypalet2','palet2'),changeImage('headerDiv','myheader','header'),changeImage('framediv','frameholder','header')">
+<img name="mypalet2" src="images/fr133palet1.gif" ALT=""  WIDTH="25" HEIGHT="530" border="0"></A></DIV> 
+
+
+<DIV ID="palet3div"><a href="javascript:void(null)"
+onMouseOver="changeImage('null','mypalet3','score1'),changeImage('headerDiv','myheader','plaatje3'),changeImage('framediv','frameholder','frame103')"
+onMouseOut="changeImage('null','mypalet3','palet3'),changeImage('headerDiv','myheader','header'),changeImage('framediv','frameholder','header')">
+<img name="mypalet3" src="images/fr103palet1.gif" ALT="" WIDTH="25" HEIGHT="530" border="0"></A></DIV> 
+
+
+<DIV ID="palet4div"><a href="javascript:void(null)"
+onMouseOver="changeImage('palet4div','mypalet4','score4'),changeImage('headerDiv','myheader','plaatje4'),changeImage('framediv','frameholder','frame94')"
+onMouseOut="changeImage('palet4div','mypalet4','palet4'),changeImage('headerDiv','myheader','header'),changeImage('framediv','frameholder','header')">
+<img name="mypalet4" src="images/fr103palet1.gif" ALT=""  WIDTH="25" HEIGHT="530" border="0"></A></DIV> 
+
+<DIV ID="palet5div"><a href="javascript:void(null)"
+onMouseOver="changeImage('palet5div','mypalet5','score5'),changeImage('headerDiv','myheader','plaatje5'),changeImage('framediv','frameholder','frame87')"
+onMouseOut="changeImage('palet5div','mypalet5','palet5'),changeImage('headerDiv','myheader','header'),changeImage('framediv','frameholder','header')">
+<img name="mypalet5" src="images/fr87palet1.gif" ALT=""  WIDTH="25" HEIGHT="530" border="0"></A></DIV>
+
+<DIV ID="palet6div"><a href="javascript:void(null)"
+onMouseOver="changeImage('palet6div','mypalet6','score6'),changeImage('headerDiv','myheader','plaatje6'),changeImage('framediv','frameholder','frame83')"
+onMouseOut="changeImage('palet6div','mypalet6','palet6'),changeImage('headerDiv','myheader','header'),changeImage('framediv','frameholder','header')">
+<img name="mypalet6" src="images/fr87palet1.gif" ALT="" WIDTH="25" HEIGHT="530" border="0"></A></DIV> 
+ 
+<DIV ID="palet7div"><a href="javascript:void(null)"
+onMouseOver="changeImage('palet7div','mypalet7','score7'),changeImage('headerDiv','myheader','plaatje7'),changeImage('framediv','frameholder','frame50')"
+onMouseOut="changeImage('vierkant7div','mypalet7','palet7'),changeImage('headerDiv','myheader','header'),changeImage('framediv','frameholder','header')">
+<img name="mypalet7" src="images/fr50palet1.gif" ALT=""  WIDTH="25" HEIGHT="530" border="0"></A></DIV> 
+
+<DIV ID="palet8div"><a href="javascript:void(null)"
+onMouseOver="changeImage('palet8div','mypalet8','score8'),changeImage('headerDiv','myheader','plaatje8'),changeImage('framediv','frameholder','frame30')"
+onMouseOut="changeImage('palet8div','mypalet8','palet8'),changeImage('headerDiv','myheader','header'),changeImage('framediv','frameholder','header')">
+<img name="mypalet8" src="images/fr50palet1.gif" ALT="" WIDTH="25" HEIGHT="530" border="0"></A></DIV> 
+
+<DIV ID="Divhome1">	
+	<A HREF="../../home/index.html"><IMG SRC="../../site/homebox2.gif" BORDER="0"></A>
+</DIV>	
+<DIV ID="Divdatum">	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;around 2000&nbsp;oefening <br> <br>&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;de pomp</DIV>
+ </TABLE>         
+</BODY>
+</HTML>

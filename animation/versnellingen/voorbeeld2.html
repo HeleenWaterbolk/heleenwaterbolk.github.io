@@ -1,0 +1,125 @@
+<html>
+<head>
+<title>  2&nbsp;x &nbsp;het zelfde frame (21):  &nbsp; a  &nbsp;alleen versnellingen (ongemarkeerd) &nbsp;  b &nbsp; uitbouw in de tijd door middel van nivoverschil en duur (gemarkeerd)</title>
+<script language="JavaScript" >
+
+function preload(imgObj,imgSrc) {
+                  if (document.images) {
+                          eval(imgObj+' = new Image()')
+                          eval(imgObj+'.src = "'+imgSrc+'"')
+                  }
+        }
+
+function changeImage(layer,imgName,imgObj) {
+                  if (document.images) {
+                          if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                          else document.images[imgName].src = eval(imgObj+".src")
+                  }
+          }
+
+
+
+</script>
+
+<script language="JavaScript">
+
+<!--
+preload('header_preload','images/header.gif')
+
+preload('quote','images/quote3.gif')
+preload('q','images/quote_over.gif')
+preload('momaweb','images/momaweb.gif')
+//-->
+</script>	
+	
+<STYLE TYPE="text/css">
+
+	<!--
+ .content,body{
+	font-family: Arial, Helvetica, sans-serif;
+	 text-align:left; letter-spacing:.10em; color:black; font-weight:normal; font-size: 18pt; 
+       } 
+A.noUL {
+        text-decoration:none; color:black;font-size: 24pt;
+        }
+ A.noUL1 {
+     text-decoration:none;    text-align:left; letter-spacing:.10em; color:blue;font-weight:normal;font-size: 18pt; 
+        } 
+          
+   A.noUL2 {
+      text-decoration:none;   text-align:left; letter-spacing:.10em;color:black;font-weight:normal;font-size: 16pt; }
+        
+         A.noUL3 {
+        text-align:left; letter-spacing:.10em; color:blue; font-weight:normal;font-size: 12pt;
+        } 
+            
+   .h {
+        text-decoration:none; color:black;font-size: 20pt;
+        }    
+A:hover {color:orange;}
+#Div1 {position:absolute; left:400; top:20; width:900; z-index:4;}
+
+#DivRate{position:absolute; left:130; top:70; width:500; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 16pt; z-index:7;}
+
+#DivRatetwee{position:absolute; left:130; top:420; width:200; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 16pt; z-index:6;}
+
+#Divtraag{position:absolute; left:130; top:470; width:400; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 16pt; z-index:6;}
+#Divdiep{position:absolute; left:130; top:520; width:400; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 16pt; z-index:6;}
+#Diva{position:absolute; left:90; top:70; width:500; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 16pt; z-index:7;}
+#Divb{position:absolute; left:90; top:420; width:500; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 16pt; z-index:7;}
+
+#Divref{position:absolute; left:940; top:30; width:400; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 14pt; z-index:7;}
+#Divperspectief{position:absolute; left:940; top:60; width:400; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 14pt; z-index:7;}
+
+#objecteen {position:absolute; left:220; top:30; width:850; z-index:4;}
+#objecttwee {position:absolute; left:220; top:385; width:900; z-index:5;}
+
+#Div2a {position:absolute; left:825; top:85; width:900; z-index:4;}
+#Div2 {position:absolute; left:825; top:135; width:900;  text-align:left; letter-spacing:.10em; color:black; font-weight:normal; font-size: 18pt; z-index:4;}
+#Div3 {position:absolute; left:825; top:185; width:900; z-index:4;}
+
+
+#Divhome {position:absolute; left:12; top:25; width:25; z-index:5;}
+#index {position:absolute; left:45; top:25; width:25; z-index:5;}
+
+-->
+</STYLE>
+
+</HEAD>
+
+<BODY BGCOLOR="#CCCCCC" topmargin="0" leftmargin="0" marginwidth="0" marginheight="0">
+
+<DIV ID="divhome"><A HREF="../../home/index.html"><IMG SRC="../../site/homebox2.gif" width="25" height="25" BORDER="0"></A></DIV>
+<DIV ID="index"><A HREF="../index.html" CLASS="noUL"><IMG SRC="../../site/box1.gif" width="25" height="25" BORDER="0"></A></DIV>
+
+
+<DIV ID="DivRate">alleen verplaatsingen</DIV>
+<DIV ID="Diva">a</DIV>
+<DIV ID="DivRatetwee">verplaatsingen</DIV>
+<DIV ID="Divb">b</DIV>
+<DIV ID="Divdiep">vertragingen</DIV>
+<DIV ID="Divtraag">verdiepingen </DIV>
+
+<DIV ID="Divdicht"><A HREF="spelers2.html" CLASS="noUL3"></A></DIV>
+<DIV ID="Divref"><A HREF="voorbeeld3.html" CLASS="noUL2">coordinaten van a en b (fr 54)</A></DIV>
+<DIV ID="Divperspectief"><A HREF="../tafels/vrijgebonden/index.html" CLASS="noUL2">vrij, gebonden </A></DIV>
+
+
+
+ <DIV ID="objecteen"><IMG SRC="images/objecteen.gif" width="880" height="355" border="0"> </DIV>
+
+ <DIV ID="objecttwee"><IMG SRC="images/objecttwee.gif" width="880" height="355" border="0"></DIV>
+        
+
+<DIV ID="Div2a"><I><FONT COLOR= "grey"></I></FONT></DIV>
+<DIV ID="Div2"></DIV> 
+<DIV ID="Div3"> </DIV>  
+<DIV ID="Div4"> </DIV>                                             
+<DIV ID="Div5"> </DIV> 
+<DIV ID="Div5a"><I> <FONT COLOR= "silver"></I></FONT></DIV> 
+<DIV ID="Div7"><A CLASS="noUL1"HREF="../supplement/motorkracht.html" > </DIV> 
+<DIV ID="Div6"></DIV> 
+<div id="resolution"><A CLASS="noUL4" ></div>
+</body>
+</HTML>
+

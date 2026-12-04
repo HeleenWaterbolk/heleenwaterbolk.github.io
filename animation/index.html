@@ -1,0 +1,164 @@
+<html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "http://www.w3.org/TR/html4/loose.dtd">
+<head>
+<title>© Beweging&nbsp;&nbsp;&nbsp;&nbsp;Plaats en tijd&nbsp;&nbsp;&nbsp;&nbsp;</title>
+<script language="JavaScript" >animatie
+
+function preload(imgObj,imgSrc) {
+                  if (document.images) {
+                          eval(imgObj+' = new Image()')
+                          eval(imgObj+'.src = "'+imgSrc+'"')
+                  }
+        }
+
+function changeImage(layer,imgName,imgObj) {
+                  if (document.images) {
+                          if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                          else document.images[imgName].src = eval(imgObj+".src")
+                  }
+          }
+</script>
+
+
+<STYLE TYPE="text/css">
+
+	<!--
+ .content,body{
+	font-family:font-weight:normal; font-size: 10pt; font-family:Helvetica Neue;  color:black; font-weight: lighter;
+       } 
+A.noUL {
+        color:yellow;font-size: 28pt;
+        }
+  A.sc{text-decoration:none;font-family: times, times new roman, serif;letter-spacing:.12em;font-size:20pt; line-height:20pt;
+	 text-align:left; letter-spacing:.10em; color:white; font-weight:normal; }
+ A.noUL1 {
+     text-decoration:none;  courier new;font-size:14pt;line-height: 14pt;color:white; letter-spacing:.10em;font-weight: lighter;
+        } 
+     
+ A.noUL2 { 
+ 
+text-decoration:none; text-align:left;   letter-spacing:.10em; color:white;font-weight:normal; font-size: 40pt;
+}
+        
+         A.noUL3 {
+        text-decoration:none; text-align:left; letter-spacing:.10em; color:white; font-weight:normal;font-size: 20pt;
+        } 
+          A.noUL4 {
+        text-decoration:none; text-align:left; letter-spacing:.10em; color:white; font-weight:normal;font-size: 14pt;
+        } 
+            A.noUL5 {
+        text-decoration:none; text-align:left; letter-spacing:.10em; color:white; font-weight:normal;font-size: 18pt;
+        }      
+   .h {
+       text-decoration:none; text-align:left; letter-spacing:.10em; color:black; font-weight:normal;font-size: 12pt;
+        }  
+    .hw {    text-decoration:none; text-align:left; font-size:14pt;line-height: 14pt;color:white; letter-spacing:.10em; 
+    }
+.sc{text-decoration:none;font-family: times, times new roman, serif;letter-spacing:.12em;font-size:20pt; line-height:20pt;
+
+	 text-align:left; letter-spacing:.10em; color:white; }
+A:hover {color:lime;}
+A:hover{text-decoration:underline;}
+
+#beweging {position:absolute; font-family: Helvetica Neue;font-size:26pt;line-height: 30pt;color:white;left:20px; top:300px; font-weight: normal;width:2000px; z-index:4;}
+#theorie{position:absolute; font-family:Helvetica Neue;font-size:24pt;line-height: 24pt;color:white;font-weight: lighter; left:400px; top:20px; width:1200px; z-index:4;}
+#Divscores {position:absolute;font-family:Helvetica;left:400px; top:20px;color:black;font-size:24pt;font-weight:normal;width:900px; z-index:4;}
+#tweepunts {position:absolute;font-family:Helvetica;left:400px; top:75px;color:black;font-size:24pt;font-weight:normal;width:900px; z-index:4;}
+
+#Divschok {position:absolute; left:400px; top:115px; width:1000px; z-index:4;}
+#Divsplits {position:absolute; left:400px; top:155px; width:800px; z-index:4;}
+#Divblaadje {position:absolute; left:400px; top:195px; width:1100px; z-index:4;}
+#Divvoorbeeld {position:absolute; left:400px; top:235px; width:1100px; z-index:4;}
+#Divcompositie {position:absolute; left:400px; top:275px; width:800px; z-index:4;}
+#Divduur{position:absolute; left:400px; top:315px; width:1000px; z-index:4;}
+
+
+#Divbox {position:absolute;font-family:courier new;font-size:18pt;line-height: 20pt;color:white;font-weight:normalr; left:400px; top:382px; width:1000px; z-index:4;}
+#Divx {position:absolute; left:650px; top:380px; width:100px; z-index:5;}
+#Divy {position:absolute; left:680px; top:380px; width:100px; z-index:5;}
+#Divz {position:absolute; left:710px; top:380px; width:100px; z-index:5;}
+
+#Divstills{position:absolute; font-family:courier new;;font-size:20pt;line-height: 20pt;color:white;font-weight: lighter;left:400px; top:426px; width:900px; z-index:4;}
+
+#div3c{position:absolute; left:850px; top:430px; width:400px; z-index:5;}
+
+#div3a {position:absolute; left:550px; top:430px; width:400px; z-index:5;}
+#div3b {position:absolute; left:670px; top:430px; width:400px; z-index:5;}
+#div3c{position:absolute; left:750px; top:430px; width:400px; z-index:5;}
+
+#voorwerp {position:absolute; left:402px; top:570px; width:900px;z-index:4;}
+#eagle {position:absolute; left:402px; top:620; width:900px;z-index:4;}
+#zuiger{position:absolute; left:405px; top:670; width:900px;z-index:4;}
+
+
+ #oud{position:absolute;left:400px;top:560px; width:900px; font-weight:normal;z-index:6;}
+#timea{position:absolute;left:400px;top:610px; width:900px; font-weight:normal;z-index:6;}
+#timeb{position:absolute;left:400px;top:655px; width:900px; font-weight:normal;z-index:6;}
+#timec{position:absolute;left:400px;top:700px; width:900px; font-weight:normal;z-index:6;}
+
+
+#spina {position:absolute; left:400px; top:645px; width:900;z-index:4;}
+#spinb {position:absolute; left:400px; top:690px; width:900;z-index:4;}
+
+
+
+#resolution{position:absolute; left:68px; top:610px; width:400px; z-index:5;}
+#quoteDiv{position:absolute; left:100px; top:700px; width:85px; z-index:5;}
+#headerDiv{position:absolute; left:257px; top:610px; width:640px; z-index:5;}
+
+#Divhome {position:absolute; left:12px; top:27px; width:25px; z-index:5;}
+#terug {position:absolute; font-family: Helvetica Neue;left:65px; top:4px; width:800px;z-index:3;}
+#voorblad{position:absolute; font-family: Helvetica Neue;left:105px; top:20px; font-size:18pt; color:black; width:800px;z-index:3;}
+//-->
+</STYLE>
+
+</HEAD>
+
+<BODY BGCOLOR="#888888" topmargin="0" leftmargin="0" marginwidth="0" marginheight="0">
+<DIV ID="beweging">B e w e g i n g<BR ><BR >T i j d</I></FONT></DIV>
+
+<!--<DIV ID="theorie"><B>T h e o r i e&nbsp;</B></DIV>-->
+
+<DIV ID="Divscores"><A CLASS="noUL" HREF="tweaks/scores1.html" ><i>Scores 1 en 2</i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i>tijd&nbsp;&nbsp; of de beweging van het licht</i ></A></DIV>
+<DIV ID="tweepunts"><a CLASS="sc" HREF="../headers/jaggies3.html"> Tweepunts perspectief </a ></DIV>
+<DIV ID="Divschok"><a CLASS="sc" HREF="../headers/3doud.html"> Swayed by impressions </a ></DIV>
+<DIV ID="Divsplits"><A CLASS="sc" HREF="zesstills/splitsing.html" ><i>Splitsing van animatie in twee&euml;n&nbsp;</DIV>
+<DIV ID="Divblaadje"><a class="sc" HREF="zesstills/voorblad2.html">Blaadjes</b>&nbsp; 1990&nbsp;&nbsp; </a ></DIV>
+<DIV ID="Divvoorbeeld"><A CLASS="sc" HREF="voorbeeld/voorbeeld.html">Figuur AA1301 instrueert de omlooptijden. Voor website gemaakt.</b ></A></DIV>
+<DIV ID="Divcompositie"><A CLASS="sc" HREF="voorbeeld/harmonischetafels.html" >Tafels</b>&nbsp;&nbsp; Representatief systeem &nbsp;Leibniz</A></DIV>
+<DIV ID="Divduur"><A CLASS="sc" HREF="voorbeeld/voorbeeld2over.html" >Kijk naar de verandering die toevoeging van duur met zich meebrengt</b></A></BR></DIV>
+
+<DIV ID="Divbox" class="sc">Black Boxing&nbsp;<span style="font-size:12pt;"></DIV>
+<DIV ID="Divx" ><A CLASS="noUL3"  HREF="tafels/intersectiona.html" > A</A></DIV>
+<DIV ID="Divy" ><A CLASS="noUL3"  HREF="tafels/intersectionb.html" > B</A></DIV>
+<DIV ID="Divz" ><A CLASS="noUL3" HREF="tafels/intersectionc.html" > C </A></DIV>
+
+
+<DIV ID="Divstills"  class="sc">Stills </DIV>
+<div id="div3a" class="h"><i ><A CLASS="noUL4" HREF="tweaks/winstaankracht/scoresvier'.html"> fr 22/23</i ></A></DIV>
+<div id="div3b" class="h"><i ><A CLASS="noUL4" HREF="tweaks/winstaankracht/scoresvijf'.html">fr 34</i ></A></DIV>
+
+<div id="div3c" class="h"><i ><A CLASS="noUL4" HREF="tweaks/winstaankracht/scoreszes'.html">fr 54</i ></A></DIV>
+
+
+<DIV ID="voorwerp"> <A CLASS="noUL5" HREF="tafels/draden/index.html">Het Slappe Koord, Het Strakke Koord &nbsp;&nbsp;</A></DIV>
+<DIV ID="eagle"> <A CLASS="noUL5" HREF="tafels/eagle/index.html"> The Eagle and the Serpent</A></DIV>
+<DIV ID="zuiger"> <A CLASS="noUL5" HREF="verticalpillar/index.html">De Tijd als pomp</A></DIV>
+
+
+<!--<DIV ID="oud"><span style="font-size:14pt;line-height: 14pt;color:white; letter-spacing:.10em;"</span> Deze animaties werken alleen op oude computers. </DIV>
+<DIV ID="timea"><A  CLASS="noUL1" HREF="timetrucking1/index.html">Time trucking&nbsp;&nbsp;&nbsp;1 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</A></DIV>
+<DIV ID="timeb"><A CLASS="noUL1" HREF="timetrucking2/index.html">Time trucking &nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</A></DIV>
+<DIV ID="timec"><A CLASS="noUL1" HREF="timetrucking3/index.html">Time trucking &nbsp;&nbsp;3 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</A></DIV>
+
+		        
+<DIV ID="spina"><A CLASS="noUL1" HREF="lightspinners/index.html">Lightspinners</A></DIV>
+<DIV ID="spinb"> <A CLASS="noUL1" HREF="thelongtime/index2.html"> The long time&nbsp;&nbsp;&nbsp;&nbsp;morfen</A></DIV>-->
+
+
+<DIV ID="divhome"><A HREF="../home/index.html"><IMG SRC="../site/homebox2.gif" width="35" height="35" BORDER="0"></A></DIV>
+<DIV ID="terug"><A CLASS="noUL2" HREF="indexzero.html"><</A> </DIV>
+<DIV ID="voorblad"><b> </b></DIV>
+</HTML>
+

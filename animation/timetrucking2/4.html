@@ -1,0 +1,51 @@
+<HTML>
+<HEAD>
+	<TITLE></TITLE>
+	<SCRIPT LANGUAGE="JavaScript">
+	<!--
+	
+	function openWin1(){
+	aWindow=window.open("page1.html","thewindow","width=256,height=192"  );
+	}
+	function openWin2(){
+	aWindow=window.open("page2.html","thewindow","width=256,height=192"  );
+	}
+//-->
+<!--
+    function loadFrames(){
+	 parent.one.location.href="1.html"
+	 parent.two.location.href="2.html"
+	
+	 return false
+	}
+//-->
+
+	</SCRIPT>
+	
+		<STYLE TYPE="text/css">
+	<!--
+ body{background-color:    #FFFFFF;
+	color:         #000000;
+	font-family:   verdana, arial,helvetica,sans-serif;
+	font-size:     24pt
+} 	
+A.noUL {
+        text-decoration:none;
+        }
+ 	
+-->
+</STYLE>
+	
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<MAP NAME="butts1"> 
+<AREA SHAPE= "rect" COORDS="82,133,124,175" HREF="#" onClick="openWin1();"  ALT="Please click me">
+<AREA SHAPE ="rect" COORDS="391,133,432,175" HREF="#" onClick="openWin2();" ALT="Please click me">
+</MAP>
+<IMG SRC="images/time.gif" width="495" height="225" border="0" VSPACE=0 HSPACE=0 USEMAP="#butts1"><BR><BR><BR>
+<SPAN STYLE="position:absolute;left:5;top:190;z-index:1">
+<A CLASS="noUL" HREF="../../home/index.html" TARGET="_parent"><IMG SRC="../../site/homebox3.gif" BORDER="0"></A></SPAN>
+<SPAN STYLE="position:absolute;left:20;top:190;z-index:1">
+<A  CLASS="noUL" HREF="../index.html" TARGET="_parent" ><IMG SRC="../../site/box1a.gif" BORDER="0"></A></SPAN>
+</BODY>
+</HTML>

@@ -1,0 +1,125 @@
+<html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "http://www.w3.org/TR/html4/loose.dtd">
+<head>
+<title>Op één tijdstip (frame) &nbsp;&nbsp;&nbsp;Beleefde tijd </title>
+<script language="JavaScript" >
+
+function preload(imgObj,imgSrc) {
+                  if (document.images) {
+                          eval(imgObj+' = new Image()')
+                          eval(imgObj+'.src = "'+imgSrc+'"')
+                  }
+        }
+
+function changeImage(layer,imgName,imgObj) {
+                  if (document.images) {
+                          if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                          else document.images[imgName].src = eval(imgObj+".src")
+                  }
+          }
+
+
+
+</script>
+
+<script language="JavaScript">
+
+<!--
+preload('header_preload','images/header.gif')
+
+preload('quote','images/quote3.gif')
+preload('q','images/quote_over.gif')
+preload('momaweb','images/momaweb.gif')
+//-->
+</script>	
+	
+<STYLE TYPE="text/css">
+
+	<!--
+ .content,body{
+	font-family: Arial, Helvetica, sans-serif;
+	 text-align:left; letter-spacing:.10em; color:black; font-weight:normal; font-size: 12pt;
+       } 
+A.noUL {
+        text-decoration:none; color:black;font-size: 24pt;
+        }
+ A.noUL1 {
+     text-decoration:none;    text-align:left; letter-spacing:.10em; color:blue;font-weight:normal;font-size: 18pt; 
+        } 
+          
+   A.noUL2 {
+     text-decoration:none;  text-align:left; letter-spacing:.10em;color:black;font-weight:normal;font-size: 16pt; }
+     A.noUL3 {
+      text-align:left; letter-spacing:.10em;color:green;font-weight:normal;font-size: 16pt; }    
+     } 
+   A.noUL4{
+     text-decoration:none;  text-align:left; letter-spacing:.10em;color:blue;font-weight:normal; }          
+   .h {
+        text-decoration:none; color:black;font-size: 20pt;
+        }    
+A:hover {color:orange;}
+A:hover{text-decoration:underline;}
+#screenstxta{position:absolute; left:210; top:20; width:850; font-size: 16pt;z-index:4;}
+#screenstxtb{position:absolute; left:430; top:20; width:850; font-size: 16pt;z-index:4;}
+#Divdonker{position:absolute; left:410; top:800; width:850; font-size: 12pt;z-index:4;}
+#Divduur{position:absolute; left:410; top:830; width:1000; font-size: 12pt;z-index:4;}
+#objecteen {position:absolute; left:240; top:50; width:850; z-index:4;}
+#objecttwee {position:absolute; left:240; top:405; width:850; z-index:4;}
+
+
+#Diva{position:absolute; left:210; top:185; width:200; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 12pt; z-index:6;}
+#Divzonder{position:absolute; left:210; top:215; width:400; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 12pt; z-index:6;}
+#Divvlak{position:absolute; left:210; top:245; width:400; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 12pt; z-index:6;}
+
+#Divb{position:absolute; left:210; top:520; width:800; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 12pt; z-index:7;}
+#Divmet{position:absolute; left:210; top:550; width:800; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 12pt; z-index:7;}
+#Divdiep{position:absolute; left:210; top:580; width:800; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 12pt; z-index:7;}
+#Divscore1{position:absolute; left:960; top:55; width:900; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 14pt; z-index:7;}
+#Divscore2{position:absolute; left:960; top:95; width:900; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 14pt; z-index:7;}
+#Divtijdstip{position:absolute; left:960; top:135; width:900; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 14pt; z-index:7;}
+#Divval{position:absolute; left:960; top:175; width:900; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 14pt; z-index:7;}
+#Divmidden{position:absolute; left:960; top:720; width:900; text-align:left; letter-spacing:.10em; color:black;font-weight:normal; font-size: 14pt; z-index:7;}
+
+#Divhome {position:absolute; left:12; top:25; width:25; z-index:5;}
+#index {position:absolute; left:45; top:25; width:25; z-index:5;}
+#Divarrow {position:absolute; left:1230; top:698;font-size:32pt;font-weight:normal;width:50;z-index:5;}
+//-->
+</STYLE>
+</HEAD>
+
+<BODY BGCOLOR="#CCCCCC" topmargin="0" leftmargin="0" marginwidth="0" marginheight="0">
+<DIV ID="screenstxta" style="color:red">Frame 54 2x</DIV>
+<DIV ID="screenstxtb" style="color:green">De toevoeging van duur verandert de aanblik</DIV>
+<!--<DIV ID="Divdonker" style="color:black">De vormen buiten het scherm liggen in het donker van de machine</DIV>-->
+<DIV ID="Divduur" style="color:black">Het korter of langer op het scherm blijven van elk figuur apart biedt actie en interactie. Kortom situaties.</DIV>
+
+<DIV ID="objecteen"><IMG SRC="images/stillbjuist.gif" width="880" height="355" border="0"> </DIV>
+<DIV ID="objecttwee"><IMG SRC="images/stillvertragingfr55b.gif" width="880" height="355" border="0"></DIV>
+
+<DIV ID="Diva">compositie:</DIV>
+<DIV ID="Divzonder">zonder duur</DIV>
+<DIV ID="Divvlak">zonder hoogte/diepte </DIV>
+
+<DIV ID="Divb">compositie:</DIV>
+<DIV ID="Divmet"> m&eacute;t duur </DIV>
+<DIV ID="Divdiep">m&eacute;t  hoogte/diepte</DIV>
+
+
+<DIV ID="Divscore1"><A HREF="../tweaks/scores1.html" CLASS="noUL2"><I>score 1</I></A></DIV>
+<DIV ID="Divscore2"><A HREF="../tweaks/scores2.html" CLASS="noUL2"><I>score 2</I></A></DIV>
+
+
+<DIV ID="Divmidden"><A HREF="voorbeeld3.html" CLASS="noUL4"><I>In het midden openscheuren&nbsp;</I></A></DIV>
+
+
+
+
+<DIV ID="divhome"><A HREF="../../home/index.html"><IMG SRC="../../site/homebox2.gif" width="25" height="25" BORDER="0"></A></DIV>
+<DIV ID="index"><A HREF="../index.html" CLASS="noUL"><IMG SRC="../../site/box1.gif" width="25" height="25" BORDER="0"></A></DIV>
+<DIV ID="Divarrow"><A CLASS="arrow" HREF="voorbeeld3.html"> </A></DIV>
+
+
+
+</HTML>
+
