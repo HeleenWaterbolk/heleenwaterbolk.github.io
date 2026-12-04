@@ -1,0 +1,276 @@
+<html>
+<head>
+<title>index</title>
+<script language="JavaScript" >
+
+function preload(imgObj,imgSrc) {
+                  if (document.images) {
+                          eval(imgObj+' = new Image()')
+                          eval(imgObj+'.src = "'+imgSrc+'"')
+                  }
+        }
+
+function changeImage(layer,imgName,imgObj) {
+                  if (document.images) {
+                          if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                          else document.images[imgName].src = eval(imgObj+".src")
+                  }
+          }
+
+</script>
+
+<script language="JavaScript">
+
+<!--
+preload('one_over','images_jag_code/001_over.gif')
+preload('one_out','images_jag_code/001.gif')
+preload('one_128','images_jag/0101_128.gif')
+
+preload('spacer_preload','images_jag_code/spacer.gif')
+
+preload('one_one_over','images_jag_code/011_over.gif')
+preload('one_one_out','images_jag_code/011.gif')
+preload('one_one_128','images_jag/0111_128.gif')
+
+preload('two_one_over','images_jag_code/021_over.gif')
+preload('two_one_out','images_jag_code/021.gif')
+preload('two_one_128','images_jag/0121_128.gif')
+
+preload('three_one_over','images_jag_code/031_over.gif')
+preload('three_one_out','images_jag_code/031.gif')
+preload('three_one_128','images_jag/0131_128.gif')
+
+preload('four_one_over','images_jag_code/041_over.gif')
+preload('four_one_out','images_jag_code/041.gif')
+preload('four_one_128','images_jag/0141_128.gif')
+
+preload('zero_two_over','images_jag_code/0102_over.gif')
+preload('zero_two_out','images_jag_code/0102.gif')
+preload('zero_two_128','images_jag/0102_128.gif')
+
+preload('one_two_over','images_jag_code/0112_over.gif')
+preload('one_two_out','images_jag_code/0112.gif')
+preload('one_two_128','images_jag/0112_128.gif')
+
+preload('two_two_over','images_jag_code/0122_over.gif')
+preload('two_two_out','images_jag_code/0122.gif')
+preload('two_two_128','images_jag/0122_128.gif')
+
+preload('three_two_over','images_jag_code/0132_over.gif')
+preload('three_two_out','images_jag_code/0132.gif')
+preload('three_two_128','images_jag/0132_128.gif')
+
+preload('four_two_over','images_jag_code/0142_over.gif')
+preload('four_two_out','images_jag_code/0142.gif')
+preload('four_two_128','images_jag/0142_128.gif')
+
+preload('zero_three_over','images_jag_code/0103_over.gif')
+preload('zero_three_out','images_jag_code/0103.gif')
+preload('zero_three_128','images_jag/0103_128.gif')
+
+preload('one_three_over','images_jag_code/0113_over.gif')
+preload('one_three_out','images_jag_code/0113.gif')
+preload('one_three_128','images_jag/0113_128.gif')
+
+preload('two_three_over','images_jag_code/0123_over.gif')
+preload('two_three_out','images_jag_code/0123.gif')
+preload('two_three_128','images_jag/0123_128.gif')
+
+preload('three_three_over','images_jag_code/0133_over.gif')
+preload('three_three_out','images_jag_code/0133.gif')
+preload('three_three_128','images_jag/0133_128.gif')
+
+preload('four_three_over','images_jag_code/0143_over.gif')
+preload('four_three_out','images_jag_code/0143.gif')
+preload('four_three_128','images_jag/0143_128.gif')
+
+preload('zero_four_over','images_jag_code/0104_over.gif')
+preload('zero_four_out','images_jag_code/0104.gif')
+preload('zero_four_128','images_jag/0104_128.gif')
+
+preload('one_four_over','images_jag_code/0114_over.gif')
+preload('one_four_out','images_jag_code/0114.gif')
+preload('one_four_128','images_jag/0114_128.gif')
+
+preload('two_four_over','images_jag_code/0124_over.gif')
+preload('two_four_out','images_jag_code/0124.gif')
+preload('two_four_128','images_jag/0124_128.gif')
+
+preload('three_four_over','images_jag_code/0134_over.gif')
+preload('three_four_out','images_jag_code/0134.gif')
+preload('three_four_128','images_jag/0134_128.gif')
+
+preload('four_four_over','images_jag_code/0144_over.gif')
+preload('four_four_out','images_jag_code/0144.gif')
+preload('four_four_128','images_jag/0144_128.gif')
+
+//-->
+
+</script>
+
+<style type="text/css">
+<!--
+
+.content,BODY{
+font-weight:normal; font-size: 14pt;line-height: 16pt; font-family:arial, helvetica, sans serif; color:"white";}
+
+A.noUL {text-decoration:none;color:#FFFFFF;} 
+A:hover {color: lime;} 
+#serie2DIV {position:absolute; left:80; top:10; width:200; z-index:3;}
+#Divhome{position:absolute; left:38; top:12; width:18; z-index:3;}
+#gotoDIV{position:absolute; left:180; top:10; width:200; z-index:3;}
+
+#heleenDIV {position:absolute; left:-80; top:-100; width:1100; z-index:1;}
+
+#oneDIV{position:absolute; left:30; top:70; width:150; z-index:2;}
+#one_oneDIV{position:absolute; left:200; top:70; width:150; z-index:2;}
+#two_oneDIV{position:absolute; left:370; top:70; width:150; z-index:2;}
+#three_oneDIV{position:absolute; left:540; top:70; width:150; z-index:2;}
+#four_oneDIV{position:absolute; left:710; top:70; width:150; z-index:2;}
+
+#zero_twoDIV{position:absolute; left:30; top:220; width:150; z-index:2;}
+#one_twoDIV{position:absolute; left:200; top:220; width:150; z-index:2;}
+#two_twoDIV{position:absolute; left:370; top:220; width:150; z-index:2;}
+#three_twoDIV{position:absolute; left:540; top:220; width:150; z-index:2;}
+#four_twoDIV{position:absolute; left:710; top:220; width:150; z-index:2;}
+
+
+#zero_threeDIV{position:absolute; left:30; top:370; width:150; z-index:2;}
+#one_threeDIV{position:absolute; left:200; top:370; width:150; z-index:2;}
+#two_threeDIV{position:absolute; left:370; top:370; width:150; z-index:2;}
+#three_threeDIV{position:absolute; left:540; top:370; width:150; z-index:2;}
+#four_threeDIV{position:absolute; left:710; top:370; width:150; z-index:2;}
+
+
+#zero_fourDIV{position:absolute; left:30; top:520; width:150; z-index:2;}
+#one_fourDIV{position:absolute; left:200; top:520; width:150; z-index:2;}
+#two_fourDIV{position:absolute; left:370; top:520; width:150; z-index:2;}
+#three_fourDIV{position:absolute; left:540; top:520; width:150; z-index:2;}
+#four_fourDIV{position:absolute; left:710; top:520; width:150; z-index:2;}
+
+
+
+//-->
+</style>
+</HEAD>
+
+<BODY BGCOLOR="#333333" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<DIV ID="serie2DIV">Serie 2</DIV>
+<DIV ID="divhome" ><A HREF="../home/index.html"><IMG SRC="../site/homebox3.gif" BORDER="0"></A></DIV>
+<DIV ID="gotoDIV"><A CLASS="noUL"HREF="jaggies1.html">Jaggies or  New Style</A></DIV>
+<DIV ID="oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('oneDIV','one_img','one_over'),changeImage('heleenDIV','heleen_name','one_128')"
+		onMouseOut="changeImage('oneDIV','one_img','one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="one_img" SRC="images_jag_code/001.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+			
+<DIV ID="one_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('one_oneDIV','one_one_img','one_one_over'),changeImage('heleenDIV','heleen_name','one_one_128')"
+		onMouseOut="changeImage('one_oneDIV','one_one_img','one_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="one_one_img" SRC="images_jag_code/011.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+			
+<DIV ID="two_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('two_oneDIV','two_one_img','two_one_over'),changeImage('heleenDIV','heleen_name','two_one_128')"
+		onMouseOut="changeImage('two_oneDIV','two_one_img','two_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="two_one_img" SRC="images_jag_code/021.gif "WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+			
+<DIV ID="three_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('three_oneDIV','three_one_img','three_one_over'),changeImage('heleenDIV','heleen_name','three_one_128')"
+		onMouseOut="changeImage('three_oneDIV','three_one_img','three_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="three_one_img" SRC="images_jag_code/031.gif "WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+			
+<DIV ID="four_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('four_oneDIV','four_one_img','four_one_over'),changeImage('heleenDIV','heleen_name','four_one_128')"
+		onMouseOut="changeImage('four_oneDIV','four_one_img','four_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="four_one_img" SRC="images_jag_code/041.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+			
+			
+			
+<DIV ID="zero_twoDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('zero_twoDIV','zero_two_img','zero_two_over'),changeImage('heleenDIV','heleen_name','zero_two_128')"	
+		onMouseOut="changeImage('zero_twoDIV','zero_two_img','zero_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="zero_two_img" SRC="images_jag_code/0102.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+		
+<DIV ID="one_twoDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('one_twoDIV','one_two_img','one_two_over'),changeImage('heleenDIV','heleen_name','one_two_128')"	
+		onMouseOut="changeImage('one_twoDIV','one_two_img','one_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="one_two_img" SRC="images_jag_code/0112.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+
+<DIV ID="two_twoDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('two_twoDIV','two_two_img','two_two_over'),changeImage('heleenDIV','heleen_name','two_two_128')"	
+		onMouseOut="changeImage('two_twoDIV','two_two_img','two_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="two_two_img" SRC="images_jag_code/0122.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+		
+
+<DIV ID="three_twoDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('three_twoDIV','three_two_img','three_two_over'),changeImage('heleenDIV','heleen_name','three_two_128')"	
+		onMouseOut="changeImage('three_twoDIV','three_two_img','three_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="three_two_img" SRC="images_jag_code/0132.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+		
+		
+<DIV ID="four_twoDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('four_twoDIV','four_two_img','four_two_over'),changeImage('heleenDIV','heleen_name','four_two_128')"	
+		onMouseOut="changeImage('four_twoDIV','four_two_img','four_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="four_two_img" SRC="images_jag_code/0142.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>		
+			
+<DIV ID="zero_threeDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('zero_threeDIV','zero_three_img','zero_three_over'),changeImage('heleenDIV','heleen_name','zero_three_128')"	
+		onMouseOut="changeImage('zero_threeDIV','zero_three_img','zero_three_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="zero_three_img" SRC="images_jag_code/0103.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+				
+<DIV ID="one_threeDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('one_threeDIV','one_three_img','one_three_over'),changeImage('heleenDIV','heleen_name','one_three_128')"	
+		onMouseOut="changeImage('one_threeDIV','one_three_img','one_three_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="one_three_img" SRC="images_jag_code/0113.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+
+<DIV ID="two_threeDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('two_threeDIV','two_three_img','two_three_over'),changeImage('heleenDIV','heleen_name','two_three_128')"	
+		onMouseOut="changeImage('two_threeDIV','two_three_img','two_three_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="two_three_img" SRC="images_jag_code/0123.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+
+
+<DIV ID="three_threeDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('three_threeDIV','three_three_img','three_three_over'),changeImage('heleenDIV','heleen_name','three_three_128')"	
+		onMouseOut="changeImage('three_threeDIV','three_three_img','three_three_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="three_three_img" SRC="images_jag_code/0133.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>	
+		
+		
+<DIV ID="four_threeDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('four_threeDIV','four_three_img','four_three_over'),changeImage('heleenDIV','heleen_name','four_three_128')"	
+		onMouseOut="changeImage('four_threeDIV','four_three_img','four_three_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="four_three_img" SRC="images_jag_code/0143.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>	
+				
+				
+<DIV ID="zero_fourDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('zero_fourDIV','zero_four_img','zero_four_over'),changeImage('heleenDIV','heleen_name','zero_four_128')"	
+		onMouseOut="changeImage('zero_fourDIV','zero_four_img','zero_four_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="zero_four_img" SRC="images_jag_code/0104.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+		
+<DIV ID="one_fourDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('one_fourDIV','one_four_img','one_four_over'),changeImage('heleenDIV','heleen_name','one_four_128')"	
+		onMouseOut="changeImage('one_fourDIV','one_four_img','one_four_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="one_four_img" SRC="images_jag_code/0114.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>		
+		
+				
+<DIV ID="two_fourDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('two_fourDIV','two_four_img','two_four_over'),changeImage('heleenDIV','heleen_name','two_four_128')"	
+		onMouseOut="changeImage('two_fourDIV','two_four_img','two_four_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="two_four_img" SRC="images_jag_code/0124.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>		
+		
+				
+<DIV ID="three_fourDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('three_fourDIV','three_four_img','three_four_over'),changeImage('heleenDIV','heleen_name','three_four_128')"	
+		onMouseOut="changeImage('three_fourDIV','three_four_img','three_four_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="three_four_img" SRC="images_jag_code/0134.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>
+		
+				
+<DIV ID="four_fourDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('four_fourDIV','four_four_img','four_four_over'),changeImage('heleenDIV','heleen_name','four_four_128')"	
+		onMouseOut="changeImage('four_fourDIV','four_four_img','four_four_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="four_four_img" SRC="images_jag_code/0144.gif" WIDTH="150" HEIGHT="70" BORDER="none"></A></DIV>		
+				
+				
+									
+<DIV ID="heleenDIV"><IMG NAME="heleen_name" SRC="images_jag_code/spacer.gif" WIDTH="1100" HEIGHT="935" HSPACE="0" VSPACE="0"></DIV>
+
+</BODY>
+</HTML>

@@ -1,0 +1,96 @@
+<html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "http://www.w3.org/TR/html4/loose.dtd">
+<head>
+<title> Set a, set b &nbsp;&nbsp;&nbsp;&nbsp; Interactie&nbsp;&nbsp;&nbsp;&nbsp;webtheorie</title>
+
+<script language="JavaScript" >
+		function preload(imgObj,imgSrc) {
+        if (document.images) {
+                eval(imgObj+' = new Image()')
+                eval(imgObj+'.src = "'+imgSrc+'"')
+        }
+}
+function changeImage(layer,imgName,imgObj) {
+        if (document.images) {
+                if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                else document.images[imgName].src = eval(imgObj+".src")
+        }
+}
+</script>
+
+	
+<STYLE TYPE="text/css">
+<!--
+	
+<style type="text/css">
+<!--
+	 body,font {
+	font-family: helvetica;arial,sans-serif,
+	font-size: 16pt;
+	line-height:20pt;
+	font-weight:regular;
+	color:yellow;
+       } 
+       
+A.h {font-size:14pt;font-family: helvetica;line-height:18pt;color:white;font-weight: normal;letter-spacing:.10em;z-index:6;}
+A.y {font-family:Helvetica Neue;text-decoration:none;font-size:14pt;line-height:18pt;color:white;font-weight: lighter;letter-spacing:.10em;z-index:6;}
+A.w {text-decoration:none;font-size:16pt;font-family: helvetica;line-height:18pt;color:black;font-weight: normal;letter-spacing:.10em;z-index:6;}
+
+
+ A:hover {color: yellow;}   
+
+ #Divhomebox {position:absolute; left:115px; top:27px; width:25px; z-index:4;}
+ #Divhomeboxb{position: absolute; left:115px; top:642px; width:25px;z-index:3;}
+
+#parent1Div {position:absolute; left:375px; top:100px; width:505px; height:505px; clip:rect(0,505,505,0); background-color:#000000; layer-background-color:#0000FF; z-index:3;}
+#nieuwbeeld{position:absolute; left:920px; top:15px; width:900px;text-align:left; letter-spacing:.10em; z-index:3;}
+#deelreeksa{position:absolute; left:920px; top:95px; width:900px;text-align:left; letter-spacing:.10em; z-index:4;}
+#deelreeksb{position:absolute; left:920px; top:125px; width:900px;text-align:left; letter-spacing:.10em; z-index:4;}
+
+#semiose{position:absolute; left:920px; top:155px; width:900px;text-align:left; letter-spacing:.10em; z-index:4;}
+
+#afween{position:absolute; left:920px; top:185px; width:900px;text-align:left; letter-spacing:.10em; z-index:4;}
+#tafels{position:absolute; left:920px; top:215px; width:900px;text-align:left; letter-spacing:.10em; z-index:4;}
+
+#verhaal{position:absolute; left:920px; top:585px; width:900px;text-align:left; letter-spacing:.10em; z-index:4;}
+#zwartdoos{position:absolute; left:920px; top:245px; width:900px;text-align:left; letter-spacing:.10em; z-index:4;}
+#licht{position:absolute; left:920px; top:165px; width:900px;text-align:left; letter-spacing:.10em; z-index:3;}
+#parallellogramdiv{position:absolute; left:175px; top:95; width:900px; text-align:left; letter-spacing:.10em; z-index:3;}
+#trapeziumdiv{position:absolute; left:227px; top:185px; width:900px; text-align:left; letter-spacing:.10em; z-index:3;}
+#rechthoekdiv{position:absolute; left:227px; top:285px; width:900px; text-align:left; letter-spacing:.10em; z-index:3;}
+#driehoekdiv{position:absolute; left:240px; top:385px; width:900px; text-align:left; letter-spacing:.10em; z-index:3;}
+#vierkantdiv{position:absolute; left:247px; top:485px; width:900px; text-align:left; letter-spacing:.10em; 
+z-index:3;}
+#cirkeldiv{position:absolute; left:276px; top:585px; width:900px; text-align:left; letter-spacing:.10em; z-index:3;}
+#sixcolors{position:absolute; left:275px;top:95px; width:503px; height:64px;z-index:3;}
+#sixshapes{position:absolute; left:375px;top:620px; width:503px; height:64px;z-index:3;}
+#diagonaal{position:absolute; left:344px;top:63px; width:510px; height:64px;z-index:3;}
+-->
+</STYLE>
+</HEAD>
+
+<BODY BGCOLOR="#666666">
+<DIV ID="DIVhomebox">
+					<A HREF="../home/index.html"><IMG SRC="../site/homebox.gif"  width="25" height="25"></FONT></A>
+				</DIV>
+<DIV ID="DIVhomeboxb">
+					<A HREF="../home/index.html"><IMG SRC="../site/homebox.gif"  width="25" height="25"></FONT></A>
+				</DIV>				
+
+<DIV ID="parent1Div" CLASS="h"></DIV>
+<DIV ID="sixcolors"><IMG SRC="images/6colors4.gif" width="64" height="510" BORDER="0"></DIV>
+<DIV ID="sixshapes"><IMG SRC="images/sollkl.gif" width="495" height="70" BORDER="0"></DIV>
+<DIV ID="nieuwbeeld"><A CLASS="h" HREF="codes_final.html"><I>REEKS 1</I></A><span style="font-size:12pt;color:white;font-family: helvetica;sans-serif;"></span></DIV>
+
+<DIV ID="deelreeksa"><A CLASS="y" HREF="blindly_a.html">set&nbsp;&nbsp;a</A></DIV>  
+<DIV ID="deelreeksb"><A CLASS="y" HREF="thefourfilters.html">set&nbsp;&nbsp;b</A></DIV> 
+<DIV ID="semiose"><A CLASS="y" HREF="magischvierkant.html">magisch vierkant</A></DIV> 
+<DIV ID="verhaal"><A CLASS="y" HREF="../texts1/index.html"> teksten 1&nbsp;&nbsp;</a></DIV>
+
+<DIV ID="donker"><A CLASS="h" HREF="../texts1/index.html"></A></DIV>
+<DIV ID="licht"><A CLASS="h" HREF="../texts1/index.html"></A></DIV>  
+ 
+</BODY>
+</BODY>
+</HTML>

@@ -1,0 +1,249 @@
+<html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "http://www.w3.org/TR/html4/loose.dtd">
+<head>
+<title>Groep 3&nbsp;&nbsp;&nbsp;Jaggies&nbsp;&nbsp; The keepers of the time</title>
+<script language="JavaScript" >
+
+function preload(imgObj,imgSrc) {
+                  if (document.images) {
+                          eval(imgObj+' = new Image()')
+                          eval(imgObj+'.src = "'+imgSrc+'"')
+                  }
+        }
+
+function changeImage(layer,imgName,imgObj) {
+                  if (document.images) {
+                          if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                          else document.images[imgName].src = eval(imgObj+".src")
+                  }
+          }
+
+</script>
+
+<script language="JavaScript">
+
+<!--
+preload('spacer_preload','images_code/spacer.gif')
+
+preload('een_over','images_code/een_over.gif')
+preload('een_out','images_code/een.gif')
+preload('eenbeeld','images/drie_eenjagdarkc.gif')
+
+preload('twee_over','images_code/twee_over.gif')
+preload('twee_out','images_code/twee.gif')
+preload('tweebeeld','images/drie_tweejagdarkc.gif')
+
+preload('drie_over','images_code/drie_over.gif')
+preload('drie_out','images_code/drie.gif')
+preload('driebeeld','images/drie_driejagdarkc.gif')
+
+
+preload('vier_over','images_code/vier_over.gif')
+preload('vier_out','images_code/vier.gif')
+preload('vierbeeld','images/drie_vierjagdarkc.gif')
+
+
+preload('vijf_over','images_code/vijf_over.gif')
+preload('vijf_out','images_code/vijf.gif')
+preload('vijfbeeld','images/drie_vijfjagdarkc.gif')
+
+preload('zes_over','images_code/zes_over.gif')
+preload('zes_out','images_code/zes.gif')
+preload('zesbeeld','images/drie_zesjagdarkc.gif')
+
+preload('zeven_over','images_code/zeven_over.gif')
+preload('zeven_out','images_code/zeven.gif')
+preload('zevenbeeld','images/drie_zevenjagdarkc.gif')
+
+preload('acht_over','images_code/acht_over.gif')
+preload('acht_out','images_code/acht.gif')
+preload('achtbeeld','images/drie_achtjagdarkc.gif')
+
+preload('negen_over','images_code/negen_over.gif')
+preload('negen_out','images_code/negen.gif')
+preload('negenbeeld','images/drie_negenjagdarkc.gif')
+
+
+preload('tien_over','images_code/tien_over.gif')
+preload('tien_out','images_code/tien.gif')
+preload('tienbeeld','images/drie_tienjagdarkc.gif')
+
+
+preload('elf_over','images_code/elf_over.gif')
+preload('elf_out','images_code/elf.gif')
+preload('elfbeeld','images/drie_elfjagdarkc.gif')
+
+
+preload('twaalf_over','images_code/twaalf_over.gif')
+preload('twaalf_out','images_code/twaalf.gif')
+preload('twaalfbeeld','images/drie_twaalfjagdarkc.gif')
+
+
+preload('dertien_over','images_code/dertien_over.gif')
+preload('dertien_out','images_code/dertien.gif')
+preload('dertienbeeld','images/drie_dertiendarkc.gif')
+
+
+preload('veertien_over','images_code/veertien_over.gif')
+preload('veertien_out','images_code/veertien.gif')
+preload('veertienbeeld','images/drie_veertienjagdarkc.gif')
+
+preload('vijftien_over','images_code/vijftien_over.gif')
+preload('vijftien_out','images_code/vijftien.gif')
+preload('vijftienbeeld','images/drie_vijftienjagdarkc.gif')
+
+
+//-->
+
+</script>
+
+<style type="text/css">
+<!--
+
+.content,BODY {
+font-weight:normal; font-size: 18pt;line-height: 18pt; font-family:arial, helvetica, sans-serif; color:black;}
+
+A.noUL{text-decoration:none;
+font-weight:normal; font-size: 18pt;line-height: 18 pt; font-family:arial, helvetica, sans-serif;color:#999999;}
+
+A.noUL1{text-decoration:none; 
+font-weight:normal; font-size: 16pt;line-height: 16pt; text-align:left; letter-spacing:.10em; color:#ffffff; font-size:normal ;}
+
+A.noUL2{text-decoration:none;
+font-weight:normal; font-size: 18pt;line-height: 20pt; font-family:geneva, helvetica, sans-serif;color:black;}
+
+
+#home{position:absolute; left:60; top:28; width:18; z-index:4;}
+#toolbox{position: absolute; left:38; top:130; width:100;z-index:4;}
+#jaggies{position:absolute; left:693 ; top:10; width:300;color:white; z-index:3;}
+
+#samen{position:absolute; left:210; top:26; width:1800; color:#999999;font-size: 20pt;line-height: 18pt; z-index:4;}
+
+#drie{position:absolute; left:510; top:24; width:200; z-index:4;} 
+#twee{position:absolute; left:560; top:24; width:200; z-index:4;}
+#een{position:absolute; left:610; top:24; width:200; z-index:4;}
+
+#vertaalduit{position:absolute;left:790; top:26; width:800;font-size:16pt;line-height: 16pt;z-index:4;}
+#afwezig{position:absolute;left:790; top:56; width:800;font-size:16pt;line-height: 16pt;z-index:4;}
+#seriedrie{position:absolute; left:925; top:22; width:800;font-size:20pt; color:white;z-index:4;}
+
+
+#eenDIV{position:absolute; left:150; top:100; width:200; z-index:2;}
+#tweeDIV{position:absolute; left:410; top:100; width:200; z-index:2;}
+#drieDIV{position:absolute; left:650; top:100; width:200; z-index:2;}
+#vierDIV{position:absolute; left:910; top:100; width:200; z-index:2;}
+#vijfDIV{position:absolute; left:150; top:240; width:200; z-index:2;}
+#zesDIV{position:absolute; left:410; top:240; width:200; z-index:2;}
+#zevenDIV{position:absolute; left:650; top:240; width:200; z-index:2;}
+#achtDIV{position:absolute; left:910; top:240; width:200; z-index:2;}
+#negenDIV{position:absolute; left:150; top:380; width:200; z-index:2;}
+#tienDIV{position:absolute; left:410; top:380; width:200; z-index:2;}
+#elfDIV{position:absolute; left:650; top:380; width:200; z-index:2;}
+#twaalfDIV{position:absolute; left:910; top:380; width:200; z-index:2;}
+#dertienDIV{position:absolute; left:150; top:520; width:200; z-index:2;}
+#veertienDIV{position:absolute; left:410; top:520; width:200; z-index:2;}
+#vijftienDIV{position:absolute; left:650; top:520; width:200; z-index:2;}
+#heleenDIV {position:absolute; left:-40; top:-200; width:1400; z-index:0;}
+A:hover {color:lime;}
+
+//-->
+</style>
+</HEAD>
+
+<BODY BGCOLOR="#444444" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+
+<DIV ID="home" ><A HREF="../../../home/index.html"><IMG SRC="../../../site/homebox3.gif" BORDER="0"></A></DIV>
+
+<DIV ID="samen">T a f e r e l e n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</DIV>
+
+<DIV ID="drie"><I><FONT COLOR="white"> 3</FONT</I></DIV>
+<DIV ID="twee"><A Class="noUL" HREF="../groeptweejag/peleton2.html"><I> 2</I></A></DIV>
+ <DIV ID="een"><A Class="noUL" HREF="../groepeenjag/peleton1.html"><I> 1</I></A></DIV> 
+               
+
+  <DIV ID="vertaalduit">  <A Class="noUL1" HREF="../groepdrie/peleton3.html">terugschakelen / switch back</A></DIV>
+  <DIV ID="afwezig">  <A Class="noUL1" HREF="../../outwardclash/tekst.html">de afwezige 3</A></DIV>
+    <DIV ID="seriedrie">  <A Class="noUL2" HREF="../../codes_final_2.html"></A></DIV> 
+                    
+<DIV ID="terug"><A Class="noUL1" HREF="../../codes_final.html"><I</I></A></DIV>			
+<DIV ID="eenDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('eenDIV','een_img','een_over'),changeImage('heleenDIV','heleen_name','eenbeeld')"
+		onMouseOut="changeImage('eenDIV','een_img','een_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="een_img" SRC="images_code/een.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+<DIV ID="tweeDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('tweeDIV','twee_img','twee_over'),changeImage('heleenDIV','heleen_name','tweebeeld')"
+		onMouseOut="changeImage('tweeDIV','twee_img','twee_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="twee_img" SRC="images_code/twee.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+<DIV ID="drieDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('drieDIV','drie_img','drie_over'),changeImage('heleenDIV','heleen_name','driebeeld')"
+		onMouseOut="changeImage('drieDIV','drie_img','drie_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="drie_img" SRC="images_code/drie.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>	
+
+			
+<DIV ID="vierDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('vierDIV','vier_img','vier_over'),changeImage('heleenDIV','heleen_name','vierbeeld')"
+		onMouseOut="changeImage('vierDIV','vier_img','vier_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="vier_img" SRC="images_code/vier.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+<DIV ID="vijfDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('vijfDIV','vijf_img','vijf_over'),changeImage('heleenDIV','heleen_name','vijfbeeld')"
+		onMouseOut="changeImage('vijfDIV','vijf_img','vijf_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="vijf_img" SRC="images_code/vijf.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+<DIV ID="zesDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('zesDIV','zes_img','zes_over'),changeImage('heleenDIV','heleen_name','zesbeeld')"
+		onMouseOut="changeImage('zesDIV','zes_img','zes_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="zes_img" SRC="images_code/zes.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+		
+<DIV ID="zevenDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('zevenDIV','zeven_img','zeven_over'),changeImage('heleenDIV','heleen_name','zevenbeeld')"
+		onMouseOut="changeImage('zevenDIV','zeven_img','zeven_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="zeven_img" SRC="images_code/zeven.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+		
+<DIV ID="achtDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('achtDIV','acht_img','acht_over'),changeImage('heleenDIV','heleen_name','achtbeeld')"
+		onMouseOut="changeImage('achtDIV','acht_img','acht_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="acht_img" SRC="images_code/acht.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>	
+		
+<DIV ID="negenDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('negenDIV','negen_img','negen_over'),changeImage('heleenDIV','heleen_name','negenbeeld')"
+		onMouseOut="changeImage('negenDIV','negen_img','negen_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="negen_img" SRC="images_code/negen.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>	
+		
+<DIV ID="tienDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('tienDIV','tien_img','tien_over'),changeImage('heleenDIV','heleen_name','tienbeeld')"
+		onMouseOut="changeImage('tienDIV','tien_img','tien_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="tien_img" SRC="images_code/tien.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+		<DIV ID="elfDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('elfDIV','elf_img','elf_over'),changeImage('heleenDIV','heleen_name','elfbeeld')"
+		onMouseOut="changeImage('elfDIV','elf_img','elf_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="elf_img" SRC="images_code/elf.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+									
+									
+<DIV ID="twaalfDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('twaalfDIV','twaalf_img','twaalf_over'),changeImage('heleenDIV','heleen_name','twaalfbeeld')"
+		onMouseOut="changeImage('twaalfDIV','twaalf_img','twaalf_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="twaalf_img" SRC="images_code/twaalf.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+       <DIV ID="dertienDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('dertienDIV','dertien_img','dertien_over'),changeImage('heleenDIV','heleen_name','dertienbeeld')"
+		onMouseOut="changeImage('dertienDIV','dertien_img','dertien_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="dertien_img" SRC="images_code/dertien.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+		 <DIV ID="veertienDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('veertienDIV','veertien_img','veertien_over'),changeImage('heleenDIV','heleen_name','veertienbeeld')"
+		onMouseOut="changeImage('veertienDIV','veertien_img','veertien_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="veertien_img" SRC="images_code/veertien.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+									
+<DIV ID="heleenDIV"><IMG NAME="heleen_name" SRC="images_code/spacer.gif" WIDTH="1400" HEIGHT="1050" HSPACE="0" VSPACE="0"></DIV>
+
+
+</BODY>
+</HTML>

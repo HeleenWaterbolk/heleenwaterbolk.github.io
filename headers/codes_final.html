@@ -1,0 +1,380 @@
+<html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "http://www.w3.org/TR/html4/loose.dtd">
+<head>
+<title>Verschijningsvormen&nbsp; Modellen van bestaan&nbsp; Werkzaamheidsbeginselen
+</title>
+<script language="JavaScript" >
+
+function preload(imgObj,imgSrc) {
+                  if (document.images) {
+                          eval(imgObj+' = new Image()')
+                          eval(imgObj+'.src = "'+imgSrc+'"')
+                  }
+        }
+
+function changeImage(layer,imgName,imgObj) {
+                  if (document.images) {
+                          if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                          else document.images[imgName].src = eval(imgObj+".src")
+                  }
+          }
+
+</script>
+<script language="JavaScript">
+
+<!--
+preload('one_one_over','images_code/AA1101_over.gif')
+preload('one_one_out','images_code/AA1101.gif')
+preload('one_one_128','images/AA1101_128a.gif')
+
+preload('spacer_preload','images_code/spacer.gif')
+
+preload('two_one_over','images_code/AA1201_over.gif')
+preload('two_one_out','images_code/AA1201.gif')
+preload('two_one_128','images/AA1201_128a.gif')
+
+preload('three_one_over','images_code/AA1301_over.gif')
+preload('three_one_out','images_code/AA1301.gif')
+preload('three_one_128','images/AA1301_128a.gif')
+
+preload('four_one_over','images_code/AA2101_over.gif')
+preload('four_one_out','images_code/AA2101.gif')
+preload('four_one_128','images/AA2101_128a.gif')
+
+preload('five_one_over','images_code/AA2201_over.gif')
+preload('five_one_out','images_code/AA2201.gif')
+preload('five_one_128','images/AA2201_128a.gif')
+
+preload('six_one_over','images_code/AA2301_over.gif')
+preload('six_one_out','images_code/AA2301.gif')
+preload('six_one_128','images/AA2301_128a.gif')
+
+preload('seven_one_over','images_code/AA3101_over.gif')
+preload('seven_one_out','images_code/AA3101.gif')
+preload('seven_one_128','images/AA3101_128a.gif')
+
+preload('eight_one_over','images_code/AA3201_over.gif')
+preload('eight_one_out','images_code/AA3201.gif')
+preload('eight_one_128','images/AA3201_128a.gif')
+
+preload('nine_one_over','images_code/AA3301_over.gif')
+preload('nine_one_out','images_code/AA3301.gif')
+preload('nine_one_128','images/AA3301_128a.gif')
+
+
+preload('one_two_over','images_code/AB1101_over.gif')
+preload('one_two_out','images_code/AB1101.gif')
+preload('one_two_128','images/AB1101_128a.gif')
+
+preload('two_two_over','images_code/AB1201_over.gif')
+preload('two_two_out','images_code/AB1201.gif')
+preload('two_two_128','images/AB1201_128a.gif')
+
+preload('three_two_over','images_code/AB1301_over.gif')
+preload('three_two_out','images_code/AB1301.gif')
+preload('three_two_128','images/AB1301_128a.gif')
+
+
+preload('four_two_over','images_code/AB2101_over.gif')
+preload('four_two_out','images_code/AB2101.gif')
+preload('four_two_128','images/AB2101_128a.gif')
+
+
+preload('five_two_over','images_code/AB2201_over.gif')
+preload('five_two_out','images_code/AB2201.gif')
+preload('five_two_128','images/AB2201_128a.gif')
+
+preload('six_two_over','images_code/AB2301_over.gif')
+preload('six_two_out','images_code/AB2301.gif')
+preload('six_two_128','images/AB2301_128a.gif')
+
+
+preload('seven_two_over','images_code/AB3101_over.gif')
+preload('seven_two_out','images_code/AB3101.gif')
+preload('seven_two_128','images/AB3101_128a.gif')
+
+preload('eight_two_over','images_code/AB3201_over.gif')
+preload('eight_two_out','images_code/AB3201.gif')
+preload('eight_two_128','images/AB3201_128a.gif')
+
+preload('nine_two_over','images_code/AB3301_over.gif')
+preload('nine_two_out','images_code/AB3301.gif')
+preload('nine_two_128','images/AB3301_128a.gif')
+
+
+preload('one_three_over','images_code/BA1201_over.gif')
+preload('one_three_out','images_code/BA1201.gif')
+preload('one_three_128','images/BA1201_128a.gif')
+
+preload('two_three_over','images_code/BA2201_over.gif')
+preload('two_three_out','images_code/BA2201.gif')
+preload('two_three_128','images/BA2201_128a.gif')
+
+preload('three_three_over','images_code/BA3201_over.gif')
+preload('three_three_out','images_code/BA3201.gif')
+preload('three_three_128','images/BA3201_128a.gif')
+
+
+preload('one_four_over','images_code/BB1101_over.gif')
+preload('one_four_out','images_code/BB1101.gif')
+preload('one_four_128','images/BB1101_128a.gif')
+
+preload('two_four_over','images_code/BB2101_over.gif')
+preload('two_four_out','images_code/BB2101.gif')
+preload('two_four_128','images/BB2101_128a.gif')
+
+preload('three_four_over','images_code/BB3101_over.gif')
+preload('three_four_out','images_code/BB3101.gif')
+preload('three_four_128','images/BB3101_128a.gif')
+
+//-->
+
+</script>
+
+<style type="text/css">
+<!--
+
+body,font {
+font-weight:normal; font-size: 20pt;line-height: 20pt; font-family:Helvetica, sans-serif; color:black;}
+
+A.noUL3 {text-decoration:none;font-family:Helvetica,sans-serif;font-size: 18pt;line-height: 18t;color:black;}
+A.noUL3a {text-decoration:none;font-family:Helvetica,sans-serif;font-size: 22pt;line-height: 18t;color:black;}
+
+A.noUL4 {text-decoration:none;font-family: arial; helvetica;font-size: 12pt;line-height:12pt;color:white;}
+A:hover {color: yellow;} 
+
+#jaggies{position:absolute; left:693 ; top:10; width:300;color:white; z-index:3;}
+#home{position:absolute; left:38; top:27; width:18; z-index:4;}
+#keepers{position:absolute; left:220; top:10; width:1300;font-size:22pt; color:white; z-index:4;}
+#vensters{position:absolute; left:220; top:775; width:700;font-size:18pt; color:black; z-index:4;}
+#code{position:absolute; left:220; top:820; width:720;font-size:18pt; color:black; z-index:4;}
+#ab{position:absolute; left:220; top:840; width:740;font-size:18pt; color:black; z-index:4;}
+#copy{position:absolute; left:840; top:819; width:1100;text-decoration:none;color:black;font-family: helvetica, arial,sans-serif;font-size: 12pt; line-height:14pt;text-align:left; letter-spacing:.12em;z-index:4;}
+
+#seteen{position:absolute; left:224; top:62; width:300;font-size:22pt; color:#FFFFFF; z-index:4;}
+#concept{position:absolute; left:380; top:63; width:900;font-size:24pt;color:black; z-index:4;}
+#settwee{position:absolute; left:715; top:63; width:900;font-size:24pt;color:black; z-index:4;}
+#seriedrie{position:absolute; left:840; top:63; width:900;font-size:24pt;color:black; z-index:4;}
+
+#versie{position:absolute; left:220; top:640; width:900;font-family:arial,helvetica;sans-serif;font-size: 12pt;line-height:22pt;color:black;z-index:4;}
+
+#seriea{position:absolute; left:226; top:605; width:900;font-size:24pt;color:black; z-index:4;}
+#serieb{position:absolute; left:226; top:635; width:900;font-size:24pt;color:black; z-index:4;}
+
+#vierkant{position:absolute; left:226; top:665; width:900; text-align:left;  z-index:4;}
+#perf{position:absolute; left:226; top:695; width:900;font-family:arial, helvetica;font-size: 14pt;line-height:22pt;color:white;z-index:4;}
+#levendig{position:absolute; left:226; top:725; width:900;font-family:arial, helvetica;font-size: 14pt;line-height:22pt;color:white;z-index:4;}
+#voorraad{position:absolute; left:226; top:755; width:900;font-family:arial, helvetica;font-size: 14pt;line-height:22pt;color:black;z-index:4;}
+#instructies{position:absolute; left:226; top:785; width:900;font-family:arial, helvetica;font-size: 14pt;line-height:22pt;color:black;z-index:4;}
+#elements{position:absolute; left:760; top:10; width:300;color:white; z-index:3;}
+#orientatiea{position:absolute; left:700; top:605; width:900;font-size:24pt;color:black; z-index:4;}
+#orientatieb{position:absolute; left:700; top:635; width:900;font-size:24pt;color:black; z-index:4;}
+#ruth{position:absolute; left:226; top:670; width:900;font-size:24pt;color:black; z-index:4;}
+#doorsturen{text-decoration:none;position:absolute; text-decoration:none;left:900; top:700; width:900;color:black;font-size:16pt;z-index:4;}
+#magisch{text-decoration:none;position:absolute; text-decoration:none;left:900; top:740; width:900;color:black;font-size:16pt;z-index:4;}
+
+
+#heleenDIV {position:absolute; left:-105; top:-55; width:1400; z-index:1;}
+
+#one_oneDIV{position:absolute; left:210; top:100; width:200; z-index:2;}
+#two_oneDIV{position:absolute; left:450; top:100; width:150; z-index:2;}
+#three_oneDIV{position:absolute; left:700; top:100; width:150; z-index:2;}
+
+#four_oneDIV{position:absolute; left:210; top:160; width:150; z-index:2;}
+#five_oneDIV{position:absolute; left:450; top:160; width:150; z-index:2;}
+#six_oneDIV{position:absolute; left:700; top:160; width:150; z-index:2;}
+
+#seven_oneDIV{position:absolute; left:210; top:220; width:150; z-index:2;}
+#eight_oneDIV{position:absolute; left:450; top:220; width:150; z-index:2;}
+#nine_oneDIV{position:absolute; left:700; top:220; width:150; z-index:2;}
+
+#one_twoDIV{position:absolute; left:210; top:280; width:150; z-index:2;}
+#two_twoDIV{position:absolute; left:450; top:280; width:150; z-index:2;}
+#three_twoDIV{position:absolute; left:700; top:280; width:150; z-index:2;}
+
+#four_twoDIV{position:absolute; left:210; top:340; width:150; z-index:2;}
+#five_twoDIV{position:absolute; left:450; top:340; width:150; z-index:2;}
+#six_twoDIV{position:absolute; left:700; top:340; width:150; z-index:2;}
+
+#seven_twoDIV{position:absolute; left:210; top:400; width:150; z-index:2;}
+#eight_twoDIV{position:absolute; left:450; top:400; width:150; z-index:2;}
+#nine_twoDIV{position:absolute; left:700; top:400; width:150; z-index:2;}
+
+#one_threeDIV{position:absolute; left:210; top:460; width:150; z-index:2;}
+#two_threeDIV{position:absolute; left:450; top:460; width:150; z-index:2;}
+#three_threeDIV{position:absolute; left:700; top:460; width:150; z-index:2;}
+#one_fourDIV{position:absolute; left:210; top:520; width:150; z-index:2;}
+#two_fourDIV{position:absolute; left:450; top:520; width:150; z-index:2;}
+#three_fourDIV{position:absolute; left:700; top:520; width:150; z-index:2;}
+
+A:hover {color:white;}
+A:hover{text-decoration:underline;}
+//-->
+</style>
+</head>
+
+<BODY BGCOLOR="#cccccc" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<DIV ID="home" ><A HREF="../home/index.html"><IMG SRC="../site/homebox3.gif"  width="25" height="25" border="0"></A></DIV>
+<DIV ID="keepers">The Keepers of the Light&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style ="font-family:Helvetica , sans-serif;font-size:20pt;">rollover</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<A HREF="datascroller/vlag.html"><span style ="font-family:Helvetica, sans-serif;font-size:20pt;">vlag</span></DIV>
+<DIV ID="seteen" ><span style="color:black";>reeks &nbsp;&nbsp;1</span></DIV>
+<DIV ID="concept"><A CLASS="noUL3" HREF="outwardclash/index.html">uit de chaos trekken</A></DIV>
+<DIV ID="settwee"><A CLASS="noUL3a" HREF="codes_final_2.html">&nbsp;&nbsp;reeks 2</A></DIV>
+
+<DIV ID="vensters"><u>Pas venster van uw computer aan</u>&nbsp;&nbsp;&nbsp;&nbsp;<br><span style="font-size:12pt; color:black;"></span>&nbsp;&nbsp;</DIV>
+<DIV ID="code"><span style="text-decoration:none;color:#ffffff;font-family: helvetica, arial,sans-serif;font-size: 13pt; color:black; line-height:12pt;text-align:left; letter-spacing:.12em;">HTML codes gemaakt voor het web rond de eeuw wisseling.</span></DIV>
+<DIV ID="ab"><span style="text-decoration:none;color:#ffffff;font-family: helvetica, arial,sans-serif;font-size: 13pt; color:black; line-height:12pt;text-align:left; letter-spacing:.12em;">Er is een <b> A </b> en <b> B </b> groep: aan de codes kun je de tweedeling zien. </span></DIV>
+
+<DIV ID="copy">&copy;&nbsp;1988-1989&nbsp;webpagina 2000&nbsp;hy waterbolk</span></DIV>
+
+<DIV ID="seriea"><A CLASS="noUL4" HREF="blindly_a.html"><I>set a </I></A></DIV>
+<DIV ID="serieb"><A CLASS="noUL4" HREF="thefourfilters.html"><I>set b</I></A></DIV>
+
+<DIV ID="orientatiea"><span style="text-decoration:none;color:#ffffff;font-family: helvetica, arial,sans-serif;font-size: 13pt; line-height:12pt;text-align:left; letter-spacing:.12em;">richting ---1 </span></DIV>
+<DIV ID="orientatieb"><span style="text-decoration:none;color:#ffffff;font-family: helvetica, arial,sans-serif;font-size: 13pt; line-height:12pt;text-align:left; letter-spacing:.12em;"><s>richtingen ---2, ---3, ---4 </s></span></DIV>
+
+<DIV ID="ruth"><span style="text-decoration:none;color:#000000;font-family: helvetica, arial,sans-serif;font-size: 13pt; line-height:12pt;text-align:left; letter-spacing:.12em;">Ruth Guzman helper</span></DIV>
+<DIV ID="doorsturen"><A HREF="transmission/emergent.html"> BB3101 ...></A>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</DIV>
+<DIV ID="magisch"><A HREF="magischvierkant.html"> MAGISCH VIERKANT</A>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</DIV>
+
+<DIV ID="one_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('one_oneDIV','one_one_img','one_one_over'),changeImage('heleenDIV','heleen_name','one_one_128')"
+		onMouseOut="changeImage('one_oneDIV','one_one_img','one_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="one_one_img" SRC="images_code/AA1101.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+			
+<DIV ID="two_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('two_oneDIV','two_one_img','two_one_over'),changeImage('heleenDIV','heleen_name','two_one_128')"
+		onMouseOut="changeImage('two_oneDIV','two_one_img','two_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="two_one_img" SRC="images_code/AA1201.gif "WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+			
+<DIV ID="three_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('three_oneDIV','three_one_img','three_one_over'),changeImage('heleenDIV','heleen_name','three_one_128')"
+		onMouseOut="changeImage('three_oneDIV','three_one_img','three_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="three_one_img" SRC="images_code/AA1301.gif "WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+			
+<DIV ID="four_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('four_oneDIV','four_one_img','four_one_over'),changeImage('heleenDIV','heleen_name','four_one_128')"
+		onMouseOut="changeImage('four_oneDIV','four_one_img','four_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="four_one_img" SRC="images_code/AA2101.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+						
+			
+<DIV ID="five_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('five_oneDIV','five_one_img','five_one_over'),changeImage('heleenDIV','heleen_name','five_one_128')"
+		onMouseOut="changeImage('five_oneDIV','five_one_img','five_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="five_one_img" SRC="images_code/AA2201.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+			
+						
+<DIV ID="six_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('six_oneDIV','six_one_img','six_one_over'),changeImage('heleenDIV','heleen_name','six_one_128')"
+		onMouseOut="changeImage('six_oneDIV','six_one_img','six_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="six_one_img" SRC="images_code/AA2301.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+			
+			
+<DIV ID="seven_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('seven_oneDIV','seven_one_img','seven_one_over'),changeImage('heleenDIV','heleen_name','seven_one_128')"
+		onMouseOut="changeImage('seven_oneDIV','seven_one_img','seven_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="seven_one_img" SRC="images_code/AA3101.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>	
+			
+						
+<DIV ID="eight_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('eight_oneDIV','eight_one_img','eight_one_over'),changeImage('heleenDIV','heleen_name','eight_one_128')"
+		onMouseOut="changeImage('eight_oneDIV','eight_one_img','eight_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="eight_one_img" SRC="images_code/AA3101.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>					
+			
+
+<DIV ID="nine_oneDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('nine_oneDIV','nine_one_img','nine_one_over'),changeImage('heleenDIV','heleen_name','nine_one_128')"
+		onMouseOut="changeImage('nine_oneDIV','nine_one_img','nine_one_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="nine_one_img" SRC="images_code/AA3101.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+			
+			
+		
+<DIV ID="one_twoDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('one_twoDIV','one_two_img','one_two_over'),changeImage('heleenDIV','heleen_name','one_two_128')"	
+		onMouseOut="changeImage('one_twoDIV','one_two_img','one_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="one_two_img" SRC="images_code/AB1101.gif" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+
+<DIV ID="two_twoDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('two_twoDIV','two_two_img','two_two_over'),changeImage('heleenDIV','heleen_name','two_two_128')"	
+		onMouseOut="changeImage('two_twoDIV','two_two_img','two_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="two_two_img" SRC="images_code/AB1201.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+
+<DIV ID="three_twoDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('three_twoDIV','three_two_img','three_two_over'),changeImage('heleenDIV','heleen_name','three_two_128')"	
+		onMouseOut="changeImage('three_twoDIV','three_two_img','three_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="three_two_img" SRC="images_code/AB1301.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+		
+		
+		
+<DIV ID="four_twoDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('four_twoDIV','four_two_img','four_two_over'),changeImage('heleenDIV','heleen_name','four_two_128')"	
+		onMouseOut="changeImage('four_twoDIV','four_two_img','four_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="four_two_img" SRC="images_code/AB2101.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>		
+					
+		
+<DIV ID="five_twoDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('five_twoDIV','five_two_img','five_two_over'),changeImage('heleenDIV','heleen_name','five_two_128')"
+		onMouseOut="changeImage('five_twoDIV','five_two_img','five_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="five_two_img" SRC="images_code/AB2201.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>		
+		
+<DIV ID="six_twoDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('six_twoDIV','six_two_img','six_two_over'),changeImage('heleenDIV','heleen_name','six_two_128')"
+		onMouseOut="changeImage('six_twoDIV','six_two_img','six_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="six_two_img" SRC="images_code/AB2301.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+					
+		
+	<DIV ID="seven_twoDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('seven_twoDIV','seven_two_img','seven_two_over'),changeImage('heleenDIV','heleen_name','seven_two_128')"
+		onMouseOut="changeImage('seven_twoDIV','seven_two_img','seven_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="seven_two_img" SRC="images_code/AB3101.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>	
+			
+	<DIV ID="eight_twoDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('eight_twoDIV','eight_two_img','eight_two_over'),changeImage('heleenDIV','heleen_name','eight_two_128')"
+		onMouseOut="changeImage('eight_twoDIV','eight_two_img','eight_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="eight_two_img" SRC="images_code/AB3201.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>		
+		
+		<DIV ID="nine_twoDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('nine_twoDIV','nine_two_img','nine_two_over'),changeImage('heleenDIV','heleen_name','nine_two_128')"
+		onMouseOut="changeImage('nine_twoDIV','nine_two_img','nine_two_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+			<IMG NAME="nine_two_img" SRC="images_code/AB3201.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>	
+		
+				
+<DIV ID="one_threeDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('one_threeDIV','one_three_img','one_three_over'),changeImage('heleenDIV','heleen_name','one_three_128')"	
+		onMouseOut="changeImage('one_threeDIV','one_three_img','one_three_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="one_three_img" SRC="images_code/BA1201.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+
+<DIV ID="two_threeDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('two_threeDIV','two_three_img','two_three_over'),changeImage('heleenDIV','heleen_name','two_three_128')"	
+		onMouseOut="changeImage('two_threeDIV','two_three_img','two_three_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="two_three_img" SRC="images_code/BA2201.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+
+
+<DIV ID="three_threeDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('three_threeDIV','three_three_img','three_three_over'),changeImage('heleenDIV','heleen_name','three_three_128')"	
+		onMouseOut="changeImage('three_threeDIV','three_three_img','three_three_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="three_three_img" SRC="images_code/BA3201.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>	
+		
+		
+<DIV ID="one_fourDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('one_fourDIV','one_four_img','one_four_over'),changeImage('heleenDIV','heleen_name','one_four_128')"	
+		onMouseOut="changeImage('one_fourDIV','one_four_img','one_four_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="one_four_img" SRC="images_code/BB1101.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>		
+		
+				
+<DIV ID="two_fourDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('two_fourDIV','two_four_img','two_four_over'),changeImage('heleenDIV','heleen_name','two_four_128')"	
+		onMouseOut="changeImage('two_fourDIV','two_four_img','two_four_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="two_four_img" SRC="images_code/BB2101.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>		
+		
+				
+<DIV ID="three_fourDIV"><A HREF="javascript:void(null)"			
+		onMouseOver="changeImage('three_fourDIV','three_four_img','three_four_over'),changeImage('heleenDIV','heleen_name','three_four_128')"	
+		onMouseOut="changeImage('three_fourDIV','three_four_img','three_four_out'),changeImage('heleenDIV','heleen_name','spacer_preload')">
+		<IMG NAME="three_four_img" SRC="images_code/BB3101.gif"  alt="picture" WIDTH="200" HEIGHT="70" BORDER="none"></A></DIV>
+									
+<DIV ID="heleenDIV"><IMG NAME="heleen_name" SRC="images_code/spacer.gif"  alt="picture" width="1400" height="935" HSPACE="0" VSPACE="0"></DIV>
+
+</body>
+</html>

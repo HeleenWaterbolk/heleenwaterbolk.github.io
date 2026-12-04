@@ -1,0 +1,284 @@
+<html>
+<head>
+<title> 3D &nbsp;&nbsp; uit AB0101 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  Om een horizontale as &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Hoeken van inval&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;     Van 15 graden naar 90 graden</title>
+<script language="JavaScript" >
+
+function preload(imgObj,imgSrc) {
+                  if (document.images) {
+                          eval(imgObj+' = new Image()')
+                          eval(imgObj+'.src = "'+imgSrc+'"')
+                  }
+        }
+
+function changeImage(layer,imgName,imgObj) {
+                  if (document.images) {
+                          if (document.layers && layer!=null) eval('document.'+layer+'.document.images["'+imgName+'"].src = '+imgObj+'.src')
+                          else document.images[imgName].src = eval(imgObj+".src")
+                  }
+          }
+
+</script>
+
+<script language="JavaScript">
+
+<!--
+
+preload('spacer_preload','images_3d_code/spacer.gif')
+
+preload('sixa_over','images_3d_code/AB11016_over.gif')
+preload('sixa_out','images_3d_code/AB11016.gif')
+preload('sixa_128','images_3d/AB11016_128.gif')
+
+preload('fivea_over','images_3d_code/AB11015_over.gif')
+preload('fivea_out','images_3d_code/AB11015.gif')
+preload('fivea_128','images_3d/AB11015_128.gif')
+
+preload('foura_over','images_3d_code/AB11014_over.gif')
+preload('foura_out','images_3d_code/AB11014.gif')
+preload('foura_128','images_3d/AB11014_128.gif')
+
+preload('threea_over','images_3d_code/AB11013_over.gif')
+preload('threea_out','images_3d_code/AB11013.gif')
+preload('threea_128','images_3d/AB11013_128.gif')
+
+preload('twoa_over','images_3d_code/AB11012_over.gif')
+preload('twoa_out','images_3d_code/AB11012.gif')
+preload('twoa_128','images_3d/AB11012_128.gif')
+
+preload('onea_over','images_3d_code/AB11011_over.gif')
+preload('onea_out','images_3d_code/AB11011.gif')
+preload('onea_128','images_3d/AB11011_128.gif')
+
+
+
+
+
+preload('sixc_over','images_3d_code/AB21016_over.gif')
+preload('sixc_out','images_3d_code/AB21016.gif')
+preload('sixc_128','images_3d/AB21016_128.gif')
+
+
+preload('fivec_over','images_3d_code/AB21015_over.gif')
+preload('fivec_out','images_3d_code/AB21015.gif')
+preload('fivec_128','images_3d/AB21015_128.gif')
+
+preload('fourc_over','images_3d_code/AB21014_over.gif')
+preload('fourc_out','images_3d_code/AB21014.gif')
+preload('fourc_128','images_3d/AB21014_128.gif')
+
+preload('threec_over','images_3d_code/AB21013_over.gif')
+preload('threec_out','images_3d_code/AB211013.gif')
+preload('threec_128','images_3d/AB21013_128.gif')
+
+preload('twoc_over','images_3d_code/AB21012_over.gif')
+preload('twoc_out','images_3d_code/AB21012.gif')
+preload('twoc_128','images_3d/AB21012_128.gif')
+
+
+preload('onec_over','images_3d_code/AB21011_over.gif')
+preload('onec_out','images_3d_code/AB21011.gif')
+preload('onec_128','images_3d/AB21011_128.gif')
+
+
+
+preload('sixe_over','images_3d_code/AB31016_over.gif')
+preload('sixe_out','images_3d_code/AB31016.gif')
+preload('sixe_128','images_3d/AB31016_128.gif')
+
+preload('fivee_over','images_3d_code/AB31015_over.gif')
+preload('fivee_out','images_3d_code/AB31015.gif')
+preload('fivee_128','images_3d/AB31015_128.gif')
+
+preload('foure_over','images_3d_code/AB31014_over.gif')
+preload('foure_out','images_3d_code/AB31014.gif')
+preload('foure_128','images_3d/AB31014_128.gif')
+
+preload('threee_over','images_3d_code/AB31013_over.gif')
+preload('threee_out','images_3d_code/AB31013.gif')
+preload('threee_128','images_3d/AB31013_128.gif')
+
+preload('twoe_over','images_3d_code/AB31012_over.gif')
+preload('twoe_out','images_3d_code/AB31012.gif')
+preload('twoe_128','images_3d/AB31012_128.gif')
+
+preload('onee_over','images_3d_code/AB31011_over.gif')
+preload('onee_out','images_3d_code/AB31011.gif')
+preload('onee_128','images_3d/AB31011_128.gif')
+
+
+
+//-->
+
+</script>
+
+<style type="text/css">
+<!--
+
+.content,BODY {
+font-weight:normal; font-size: 24pt;line-height: 24pt; font-family:helvetica; color:white;}
+
+A.a {text-decoration:none;color:#0000FF;font-size: 30pt;}
+
+A.noUL {text-decoration:none;font-family:arial, helvetica;font-weight:normal;font-size: 20pt;line-height: 20pt;color:#FFFFFF;} 
+A:hover{color:yellow;} 
+
+
+#gotoDIV{position:absolute; left:180; top:15; width:300; z-index:3;}
+#arrows1 {position:absolute; left: 35; top:43; width:30; z-index:4;}
+#arrows2 {position:absolute; left:1095; top:600; width:30; z-index:4;}
+
+#home{position:absolute; left:38; top:600; width:18; z-index:3;}
+#index{position:absolute; left:80; top:600; width:18; z-index:3;}
+
+#serie3 {position:absolute; left:220; top:40; width:400; z-index:3;}
+#serie1{position:absolute; left:785; top:44; width:300;font-size:36; z-index:4;}
+#serie2{position:absolute; left:975; top:44; width:400;color:white; z-index:4;}
+
+#heleenDIV {position:absolute; left:-85; top:-55; width:1400; z-index:0;}
+#janDIV {position:absolute; left:-85; top:-55; width:1400; z-index:0;}
+#ruthDIV {position:absolute; left:-85; top:-55; width:1400; z-index:0;}
+
+#oneaDIV{position:absolute; left:110; top:200; width:170; z-index:2;}
+#twoaDIV{position:absolute; left:278; top:200; width:170; z-index:2;}
+#threeaDIV{position:absolute; left:446; top:200; width:170; z-index:2;}
+#fouraDIV{position:absolute; left:612; top:200; width:170; z-index:2;}
+#fiveaDIV{position:absolute; left:778; top:200; width:170; z-index:2;}
+#sixaDIV{position:absolute; left:944; top:200; width:170; z-index:2;}
+
+#onecDIV{position:absolute; left:110; top:270; width:170; z-index:2;}
+#twocDIV{position:absolute; left:278; top:270; width:170; z-index:2;}
+#threecDIV{position:absolute; left:446; top:270; width:170; z-index:2;}
+#fourcDIV{position:absolute; left:612; top:270; width:170; z-index:2;}
+#fivecDIV{position:absolute; left:778; top:270; width:170; z-index:2;}
+#sixcDIV{position:absolute; left:944; top:270; width:170; z-index:2;}
+
+
+#oneeDIV{position:absolute; left:110; top:340; width:170; z-index:2;}
+#twoeDIV{position:absolute; left:278; top:340; width:170; z-index:2;}
+#threeeDIV{position:absolute; left:446; top:340; width:170; z-index:2;}
+#foureDIV{position:absolute; left:612; top:340; width:170; z-index:2;}
+#fiveeDIV{position:absolute; left:778; top:340; width:170; z-index:2;}
+#sixeDIV{position:absolute; left:944; top:340; width:170; z-index:2;}
+
+//-->
+</style>
+</HEAD>
+
+<BODY BGCOLOR="#999999" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<DIV ID="home" ><A HREF="../home/index.html"><IMG SRC="../site/homeboxbl.gif" width="25" height="25" BORDER="0"></A></DIV>
+<DIV ID="index" ><A HREF="3doud.html"><IMG SRC="../site/boxdikbl.gif"  width="25" height="25" BORDER="0"></A></DIV>
+
+<DIV ID="serie3">R e e k s&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;bldz 1</DIV>
+<DIV ID="serie1"><A CLASS="noUL"  HREF="codes_final.html">reeks 1</A></DIV>
+<DIV ID="serie2"><A CLASS="noUL" HREF="codes_final_2.html">reeks 2</A></DIV>
+
+<div id="arrows1"><A CLASS="a" HREF="codes_final_3b.html">></A></DIV>
+<div id="arrows2"><A CLASS="a" HREF="codes_final_3b.html">></A></DIV>
+
+<DIV ID="oneaDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('oneaDIV','onea_img','onea_over'),changeImage('janDIV','jan_name','onea_128')"
+		onMouseOut="changeImage('oneaDIV','onea_img','onea_out'),changeImage('janDIV','jan_name','spacer_preload')">
+			<IMG NAME="onea_img" SRC="images_3d_code/AB11011.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>
+			
+
+<DIV ID="twoaDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('twoaDIV','twoa_img','twoa_over'),changeImage('janDIV','jan_name','twoa_128')"
+		onMouseOut="changeImage('twoaDIV','twoa_img','twoa_out'),changeImage('janDIV','jan_name','spacer_preload')">
+			<IMG NAME="twoa_img" SRC="images_3d_code/AB11012.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>
+			
+<DIV ID="threeaDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('threeaDIV','threea_img','threea_over'),changeImage('janDIV','jan_name','threea_128')"
+		onMouseOut="changeImage('threeaDIV','threea_img','threea_out'),changeImage('janDIV','jan_name','spacer_preload')">
+			<IMG NAME="threea_img" SRC="images_3d_code/AB11013.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>
+			
+			
+<DIV ID="fouraDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('fouraDIV','foura_img','foura_over'),changeImage('janDIV','jan_name','foura_128')"
+		onMouseOut="changeImage('fouraDIV','foura_img','foura_out'),changeImage('janDIV','jan_name','spacer_preload')">
+			<IMG NAME="foura_img" SRC="images_3d_code/AB11014.gif" WIDTH="170"  HEIGHT="30" BORDER="none"></A></DIV>
+			
+<DIV ID="fiveaDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('fiveaDIV','fivea_img','fivea_over'),changeImage('janDIV','jan_name','fivea_128')"
+		onMouseOut="changeImage('fiveaDIV','fivea_img','fivea_out'),changeImage('janDIV,'jan_name','spacer_preload')">
+			<IMG NAME="fivea_img" SRC="images_3d_code/AB11015.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>
+			
+			
+			
+<DIV ID="sixaDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('sixaDIV','sixa_img','sixa_over'),changeImage('janDIV','jan_name','sixa_128')"
+		onMouseOut="changeImage('sixaDIV','sixa_img','sixa_out'),changeImage('janDIV','jan_name','spacer_preload')">
+			<IMG NAME="sixa_img" SRC="images_3d_code/AB11016.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>
+			
+			
+
+<DIV ID="sixcDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('sixcDIV','sixc_img','sixc_over'),changeImage('janDIV','jan_name','sixc_128')"
+		onMouseOut="changeImage('sixcDIV','sixc_img','sixc_out'),changeImage('janDIV','jan_name','spacer_preload')">
+			<IMG NAME="sixc_img" SRC="images_3d_code/AB21016.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>
+			
+<DIV ID="fivecDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('fivecDIV','fivec_img','fivec_over'),changeImage('janDIV','jan_name','fivec_128')"
+		onMouseOut="changeImage('fivecDIV','fivec_img','fivec_out'),changeImage('janDIV','jan_name','spacer_preload')">
+			<IMG NAME="fivec_img" SRC="images_3d_code/AB21015.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>
+									
+			
+<DIV ID="fourcDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('fourcDIV','fourc_img','fourc_over'),changeImage('janDIV','jan_name','fourc_128')"
+		onMouseOut="changeImage('fourcDIV','fourc_img','fourc_out'),changeImage('janDIV','jan_name','spacer_preload')">
+			<IMG NAME="fourc_img" SRC="images_3d_code/AB21014.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>
+												
+			
+<DIV ID="threecDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('threecDIV','threec_img','threec_over'),changeImage('janDIV','jan_name','threec_128')"
+		onMouseOut="changeImage('threecDIV','threec_img','threec_out'),changeImage('janDIV','jan_name','spacer_preload')">
+			<IMG NAME="threec_img" SRC="images_3d_code/AB21013.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>
+															
+<DIV ID="twocDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('twocDIV','twoc_img','twoc_over'),changeImage('janDIV','jan_name','twoc_128')"
+		onMouseOut="changeImage('twocDIV','twoc_img','twoc_out'),changeImage('janDIV','jan_name','spacer_preload')">
+			<IMG NAME="twoc_img" SRC="images_3d_code/AB21012.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>			
+			
+<DIV ID="onecDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('onecDIV','onec_img','onec_over'),changeImage('janDIV','jan_name','onec_128')"
+		onMouseOut="changeImage('onecDIV','onec_img','onec_out'),changeImage('janDIV','jan_name','spacer_preload')">
+			<IMG NAME="onec_img" SRC="images_3d_code/AB21011.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>			
+	
+			
+<DIV ID="sixeDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('sixeDIV','sixe_img','sixe_over'),changeImage('ruthDIV','ruth_name','sixe_128')"
+		onMouseOut="changeImage('sixeDIV','sixe_img','sixe_out'),changeImage('ruthDIV','ruth_name','spacer_preload')">
+			<IMG NAME="sixe_img" SRC="images_3d_code/AB31016.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>			
+						
+<DIV ID="fiveeDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('fiveeDIV','fivee_img','fivee_over'),changeImage('ruthDIV','ruth_name','fivee_128')"
+		onMouseOut="changeImage('fiveeDIV','fivee_img','fivee_out'),changeImage('ruthDIV','ruth_name','spacer_preload')">
+			<IMG NAME="fivee_img" SRC="images_3d_code/AB31015.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>			
+																									
+<DIV ID="foureDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('foureDIV','foure_img','foure_over'),changeImage('ruthDIV','ruth_name','foure_128')"
+		onMouseOut="changeImage('foureDIV','foure_img','foure_out'),changeImage('ruthDIV','ruth_name','spacer_preload')">
+			<IMG NAME="foure_img" SRC="images_3d_code/AB31014.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>	
+			
+<DIV ID="threeeDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('threeeDIV','threee_img','threee_over'),changeImage('ruthDIV','ruth_name','threee_128')"
+		onMouseOut="changeImage('threeeDIV','threee_img','threee_out'),changeImage('ruthDIV','ruth_name','spacer_preload')">
+			<IMG NAME="threee_img" SRC="images_3d_code/AB31011.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>
+			
+			
+<DIV ID="twoeDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('twoeDIV','twoe_img','twoe_over'),changeImage('ruthDIV','ruth_name','twoe_128')"
+		onMouseOut="changeImage('twoeDIV','twoe_img','twoe_out'),changeImage('ruthDIV','ruth_name','spacer_preload')">
+			<IMG NAME="twoe_img" SRC="images_3d_code/AB31012.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>				
+			
+<DIV ID="oneeDIV"><A HREF="javascript:void(null)"
+		onMouseOver="changeImage('oneeDIV','onee_img','onee_over'),changeImage('ruthDIV','ruth_name','onee_128')"
+		onMouseOut="changeImage('oneeDIV','onee_img','onee_out'),changeImage('ruthDIV','ruth_name','spacer_preload')">
+			<IMG NAME="onee_img" SRC="images_3d_code/AB31011.gif" WIDTH="170" HEIGHT="30" BORDER="none"></A></DIV>				
+			
+					
+													
+<DIV ID="heleenDIV"><IMG NAME="heleen_name" SRC="images_3d_code/spacer.gif" WIDTH="1400" HEIGHT="935" HSPACE="0" VSPACE="0"></DIV>
+<DIV ID="janDIV"><IMG NAME="jan_name" SRC="images_3d_code/spacer.gif" WIDTH="1400" HEIGHT="935" HSPACE="0" VSPACE="0"></DIV>
+<DIV ID="ruthDIV"><IMG NAME="ruth_name" SRC="images_3d_code/spacer.gif" WIDTH="1400" HEIGHT="935" HSPACE="0" VSPACE="0"></DIV>
+</BODY>
+</HTML>
